@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Material Version="1.5.0" Name="autumn-mown-island" Guid="{5DBB5F01-12E4-5097-A296-3A8F945C1371}" Context="Ground surface" SurfaceType="GRASS" Type="CODE_DIFFUSE" Metal="0.0" Rough="0.98" Opacity="1.0" BlendMode="Opaque">
+  <TagList />
+  <FlagList />
+  <TextureList>
+    <Texture FileName="Textures\KMVL_AUTUMN_ISLAND_ALBEDO.PNG" Binding="MTL_BITMAP_DECAL0" />
+  </TextureList>
+  <Attributes>
+    <Diffuse Red="1" Green="1" Blue="1" />
+    <Emissive Red="0" Green="0" Blue="0" />
+    <UVOffset U="0" V="0" />
+    <UVScale U="1" V="1" />
+    <UVRotate>0</UVRotate>
+  </Attributes>
+</Material>

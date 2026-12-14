@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetPackage Version="0.5.0">
+  <ItemSettings>
+    <ContentType>SCENERY</ContentType>
+    <Title>KMVL Morrisville-Stowe</Title>
+    <Manufacturer>reproscenes</Manufacturer>
+    <Creator>Repro</Creator>
+  </ItemSettings>
+  <Flags>
+    <VisibleInStore>false</VisibleInStore>
+    <CanBeReferenced>false</CanBeReferenced>
+  </Flags>
+  <PackageOrderHint>CUSTOM_AIRPORT</PackageOrderHint>
+  <AssetGroups>
+    <AssetGroup Name="ContentInfo">
+      <Type Version="0">ContentInfo</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageDefinitions\reproscenes-airport-kmvl-morrisville\ContentInfo\</AssetDir>
+      <OutputDir>ContentInfo\reproscenes-airport-kmvl-morrisville\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="kmvl-models">
+      <Type Version="1">ModelLib</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\ModelLib\</AssetDir>
+      <OutputDir>Scenery\airport-kmvl-morrisville\scenery\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="scenery">
+      <Type Version="0">Airport</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\Scenery\airport-kmvl-morrisville\scenery\</AssetDir>
+      <OutputDir>Scenery\airport-kmvl-morrisville\scenery\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="PapiAerial">
+      <Type Version="0">CGL</Type>
+      <Flags><FSXCompatibility>false</FSXCompatibility></Flags>
+      <AssetDir>PackageSources\CGL\</AssetDir>
+      <OutputDir>CGL\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="reproscenes-kmvl-materials">
+      <Type>MaterialLib</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\MaterialLib\</AssetDir>
+      <OutputDir>MaterialLibs\reproscenes-kmvl-materials\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="kmvl-surroundings-scenery">
+      <Type Version="0">BGL</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\Scenery\kmvl-farm-yard\scenery\</AssetDir>
+      <OutputDir>Scenery\kmvl-farm-yard\scenery\</OutputDir>
+    </AssetGroup>
+  </AssetGroups>
+</AssetPackage>

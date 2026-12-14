@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <ExclusionRectangle latitudeMinimum="44.538394152" latitudeMaximum="44.538502008" longitudeMinimum="-72.616244297" longitudeMaximum="-72.616092043" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE" />
+  <SceneryObject displayName="North garage" instanceId="{e3bb293f-7e2f-5e27-9a2b-334e9f5b2150}" lat="44.53844808" lon="-72.61616817" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="267.0000" imageComplexity="NORMAL">
+    <LibraryObject name="{09BB5693-D31D-5E36-838C-6196DA12F535}" scale="1" />
+  </SceneryObject>
+  <ExclusionRectangle latitudeMinimum="44.538392966" latitudeMaximum="44.538486274" longitudeMinimum="-72.616687732" longitudeMaximum="-72.616360748" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE" />
+  <SceneryObject displayName="Northwest row hangar" instanceId="{c1ee8e76-fab8-5454-a203-bddf0f9fc9c2}" lat="44.53843962" lon="-72.61652424" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="358.5000" imageComplexity="NORMAL">
+    <LibraryObject name="{133FFE05-D7AE-5672-BE5A-D02186B383CE}" scale="1" />
+  </SceneryObject>
+  <ExclusionRectangle latitudeMinimum="44.538087764" latitudeMaximum="44.538188536" longitudeMinimum="-72.616679385" longitudeMaximum="-72.616352795" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE" />
+  <SceneryObject displayName="Middle west-row north hangar" instanceId="{ed6cf9e3-7792-549e-b7e1-1faae863a0fc}" lat="44.53813815" lon="-72.61651609" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="178.2000" imageComplexity="NORMAL">
+    <LibraryObject name="{8ABF2270-9002-5A6E-A8B2-E90594506A0A}" scale="1" />
+  </SceneryObject>
+  <ExclusionRectangle latitudeMinimum="44.537962996" latitudeMaximum="44.538064924" longitudeMinimum="-72.616673790" longitudeMaximum="-72.616347830" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE" />
+  <SceneryObject displayName="Middle west-row south hangar" instanceId="{22192daf-e236-50f8-82bd-8ecee4ed3bc5}" lat="44.53801396" lon="-72.61651081" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="357.9000" imageComplexity="NORMAL">
+    <LibraryObject name="{C6F9764F-C44B-5617-8D26-DC74FAC73AE3}" scale="1" />
+  </SceneryObject>
+  <ExclusionRectangle latitudeMinimum="44.537165441" latitudeMaximum="44.537354202" longitudeMinimum="-72.615963910" longitudeMaximum="-72.615684683" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE" />
+  <SceneryObject displayName="Hangar north of terminal taxi connector" instanceId="{4404568d-9f46-50d9-a4b1-3b6a86ea7d54}" lat="44.53728483" lon="-72.61580348" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="269.0000" imageComplexity="NORMAL">
+    <LibraryObject name="{63C1A59B-EE56-55C7-BB76-AE618006C2AE}" scale="1" />
+  </SceneryObject>
+  <ExclusionRectangle latitudeMinimum="44.536728521" latitudeMaximum="44.536863879" longitudeMinimum="-72.615822954" longitudeMaximum="-72.615711606" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE" />
+  <SceneryObject displayName="1984 terminal" instanceId="{85f5e6b4-b4c7-55c2-8a3b-4bb676689d3b}" lat="44.5367962" lon="-72.61576728" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="88.3" imageComplexity="NORMAL">
+    <LibraryObject name="{84CB1827-7B77-5640-9D2B-DF3873B10957}" scale="1" />
+  </SceneryObject>
+</FSData>

@@ -1,0 +1,157 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "KMVL VT-100 ribbon"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0
+    }
+  ],
+  "materials": [
+    {
+      "name": "VT-100 photographic ribbon",
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.88
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "uri": "kmvl-vt100-ribbon-15.png"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 33071,
+      "wrapT": 33071
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kmvl-vt100-ribbon-15.bin",
+      "byteLength": 11084
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 3504,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3504,
+      "byteLength": 3504,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7008,
+      "byteLength": 2336,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9344,
+      "byteLength": 1740,
+      "target": 34963
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 292,
+      "type": "VEC3",
+      "min": [
+        -43.201820373535156,
+        0.0,
+        -140.64454650878906
+      ],
+      "max": [
+        46.524688720703125,
+        0.0,
+        141.0094451904297
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 292,
+      "type": "VEC3",
+      "min": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "max": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 292,
+      "type": "VEC2",
+      "min": [
+        0.00390625,
+        0.0001220703125
+      ],
+      "max": [
+        0.99609375,
+        0.9998779296875
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 870,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        291
+      ]
+    }
+  ]
+}

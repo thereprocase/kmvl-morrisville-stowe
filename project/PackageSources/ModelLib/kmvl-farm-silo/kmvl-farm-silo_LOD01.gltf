@@ -1,0 +1,390 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.1.18",
+    "version": "2.0",
+    "extensions": {
+      "ASOBO_normal_map_convention": {
+        "tangent_space_convention": "DirectX"
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "kmvl-farm-silo",
+      "extensions": {
+        "ASOBO_unique_id": {
+          "id": "kmvl-farm-silo-kmvl-farm-silo"
+        }
+      }
+    },
+    {
+      "mesh": 1,
+      "name": "kmvl-farm-silo-collision",
+      "extensions": {
+        "ASOBO_unique_id": {
+          "id": "kmvl-farm-silo-kmvl-farm-silo-collision"
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "Farm wall metal_blue",
+      "normalTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0.3499999940395355,
+        "roughnessFactor": 0.550000011920929
+      },
+      "extensions": {
+        "ASOBO_material_detail_map": {
+          "UVScale": 0.173,
+          "detailColorTexture": {
+            "index": 4
+          }
+        }
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Farm roof metal_white",
+      "normalTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicFactor": 0.75,
+        "roughnessFactor": 0.41999998688697815
+      },
+      "extensions": {
+        "ASOBO_material_detail_map": {
+          "UVScale": 1.557,
+          "detailColorTexture": {
+            "index": 4
+          }
+        }
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "KMVL invisible collision.001",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.800000011920929
+      },
+      "extensions": {
+        "ASOBO_material_invisible": {
+          "enabled": true
+        },
+        "ASOBO_tags": {
+          "tags": [
+            "Collision"
+          ]
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "kmvl-farm-silo.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5,
+            "TEXCOORD_0": 6
+          },
+          "indices": 7,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "kmvl-farm-silo-collision.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 8,
+            "NORMAL": 9,
+            "TEXCOORD_0": 10
+          },
+          "indices": 11,
+          "material": 2
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "source": 4,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/png",
+      "name": "kmvl-farm-wall-metal-blue-normal",
+      "uri": "kmvl-farm-wall-metal-blue-normal.png"
+    },
+    {
+      "mimeType": "image/png",
+      "name": "kmvl-farm-wall-metal-blue-albedo",
+      "uri": "kmvl-farm-wall-metal-blue-albedo.png"
+    },
+    {
+      "mimeType": "image/png",
+      "name": "kmvl-farm-roof-metal-white-normal",
+      "uri": "kmvl-farm-roof-metal-white-normal.png"
+    },
+    {
+      "mimeType": "image/png",
+      "name": "kmvl-farm-roof-metal-white-albedo",
+      "uri": "kmvl-farm-roof-metal-white-albedo.png"
+    },
+    {
+      "uri": "kmvl-mottle-detail-r2.png",
+      "mimeType": "image/png",
+      "name": "kmvl-mottle-detail"
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 40,
+      "max": [
+        3,
+        11.5,
+        2.8531694412231445
+      ],
+      "min": [
+        -3,
+        0,
+        -2.8531694412231445
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 40,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 40,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 60,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 130,
+      "max": [
+        3.0799999237060547,
+        14.569999694824219,
+        2.9292540550231934
+      ],
+      "min": [
+        -3.0799999237060547,
+        11.5,
+        -2.9292540550231934
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 130,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 130,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 204,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        2.5799999237060547,
+        8.741999626159668,
+        2.5799999237060547
+      ],
+      "min": [
+        -2.5799999237060547,
+        0,
+        -3.25
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 480,
+      "byteOffset": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 480,
+      "byteOffset": 480,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 320,
+      "byteOffset": 960,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 120,
+      "byteOffset": 1280,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1560,
+      "byteOffset": 1400,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1560,
+      "byteOffset": 2960,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1040,
+      "byteOffset": 4520,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 408,
+      "byteOffset": 5560,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 288,
+      "byteOffset": 5968,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 288,
+      "byteOffset": 6256,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 192,
+      "byteOffset": 6544,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 72,
+      "byteOffset": 6736,
+      "target": 34963
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 6808,
+      "uri": "kmvl-farm-silo_LOD01.bin"
+    }
+  ],
+  "extensionsUsed": [
+    "ASOBO_material_detail_map",
+    "ASOBO_material_invisible",
+    "ASOBO_normal_map_convention",
+    "ASOBO_tags",
+    "ASOBO_unique_id"
+  ]
+}

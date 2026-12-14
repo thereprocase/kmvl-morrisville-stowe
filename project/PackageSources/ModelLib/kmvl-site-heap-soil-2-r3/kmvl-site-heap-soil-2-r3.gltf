@@ -1,0 +1,202 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "KMVL make_site_mounds.py"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0
+    }
+  ],
+  "extensionsUsed": [
+    "ASOBO_material_detail_map"
+  ],
+  "materials": [
+    {
+      "name": "kmvl-site-soil-r3",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.97
+      },
+      "extensions": {
+        "ASOBO_material_detail_map": {
+          "UVScale": 7.0,
+          "detailColorTexture": {
+            "index": 1
+          }
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "COLOR_0": 4
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "uri": "kmvl-site-soil-r3.png"
+    },
+    {
+      "uri": "kmvl-site-heap-grain-detail-r3.png"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 1,
+      "sampler": 1
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 33071,
+      "wrapT": 33071
+    },
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kmvl-site-heap-soil-2-r3.bin",
+      "byteLength": 12864
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 2604,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2604,
+      "byteLength": 2604,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5208,
+      "byteLength": 1736,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6944,
+      "byteLength": 2448,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9392,
+      "byteLength": 3472,
+      "target": 34962
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 217,
+      "type": "VEC3",
+      "min": [
+        -7.7399163246154785,
+        0.019999999552965164,
+        -6.09354305267334
+      ],
+      "max": [
+        7.7399163246154785,
+        1.675057291984558,
+        6.09354305267334
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 217,
+      "type": "VEC3",
+      "min": [
+        -0.3155009150505066,
+        0.864467442035675,
+        -0.4284861385822296
+      ],
+      "max": [
+        0.35977205634117126,
+        0.9995748996734619,
+        0.48698872327804565
+      ]
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 217,
+      "type": "VEC2",
+      "min": [
+        0.0872044488787651,
+        0.07238295674324036
+      ],
+      "max": [
+        0.9127955436706543,
+        0.9276170134544373
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 1224,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        216
+      ]
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 217,
+      "type": "VEC4",
+      "min": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "max": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ]
+}

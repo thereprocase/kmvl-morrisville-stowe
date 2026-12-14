@@ -1,0 +1,8 @@
+Packages/
+PackagesMetadata/
+_PackageInt/
+*.user
+__pycache__/
+tools/*-preview.jpg
+tools/*-albedo-srgb.png
+tools/surfaces-preview.png

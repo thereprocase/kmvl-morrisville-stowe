@@ -1,0 +1,308 @@
+{
+ "about": "Each patch names its material: mown (default, striped), verge and dry (the same stripes in the colour of the runway verge and of the dry north infield) or unmown. Grass laid over prints in the simulator's aerial image that the airfield does not have. Each patch becomes an Apron of priority 1 in the airport XML, so the runway and every paved apron draw above it and its ends may run under them. Rings are latitude, longitude; corners are rounded by the generator.",
+ "patches": [
+  {
+   "name": "KMVL patch old connector 44.5372",
+   "material": "dry",
+   "why": "Second connector print of the aerial image; not on the FAA airport diagram of cycle 2611.",
+   "falloff": 3.0,
+   "ring": [
+    [
+     44.537142,
+     -72.61503
+    ],
+    [
+     44.537278,
+     -72.61503
+    ],
+    [
+     44.537278,
+     -72.61442
+    ],
+    [
+     44.537317,
+     -72.61433
+    ],
+    [
+     44.537317,
+     -72.6142
+    ],
+    [
+     44.537113,
+     -72.6142
+    ],
+    [
+     44.537113,
+     -72.61433
+    ],
+    [
+     44.537142,
+     -72.61442
+    ]
+   ]
+  },
+  {
+   "name": "KMVL patch old segmented circle",
+   "material": "unmown",
+   "why": "Paved disc and markers of the segmented circle in the aerial image, beside taxiway A. The 18 March 2026 state briefing shows the circle relocated for the taxiway; the drawn airfield has it further south. Radius 26 m: the rim marks of the print reach 23 m from the centre.",
+   "falloff": 3.0,
+   "ring": [
+    [
+     44.53517,
+     -72.615201
+    ],
+    [
+     44.535162,
+     -72.615116
+    ],
+    [
+     44.535139,
+     -72.615037
+    ],
+    [
+     44.535101,
+     -72.614969
+    ],
+    [
+     44.535053,
+     -72.614917
+    ],
+    [
+     44.534997,
+     -72.614885
+    ],
+    [
+     44.534936,
+     -72.614873
+    ],
+    [
+     44.534875,
+     -72.614885
+    ],
+    [
+     44.534819,
+     -72.614917
+    ],
+    [
+     44.534771,
+     -72.614969
+    ],
+    [
+     44.534733,
+     -72.615037
+    ],
+    [
+     44.53471,
+     -72.615116
+    ],
+    [
+     44.534702,
+     -72.615201
+    ],
+    [
+     44.53471,
+     -72.615286
+    ],
+    [
+     44.534733,
+     -72.615365
+    ],
+    [
+     44.534771,
+     -72.615433
+    ],
+    [
+     44.534819,
+     -72.615485
+    ],
+    [
+     44.534875,
+     -72.615517
+    ],
+    [
+     44.534936,
+     -72.615529
+    ],
+    [
+     44.534997,
+     -72.615517
+    ],
+    [
+     44.535053,
+     -72.615485
+    ],
+    [
+     44.535101,
+     -72.615433
+    ],
+    [
+     44.535139,
+     -72.615365
+    ],
+    [
+     44.535162,
+     -72.615286
+    ]
+   ]
+  },
+  {
+   "name": "KMVL patch old pad runway 1 threshold",
+   "material": "verge",
+   "why": "Pale paved pad west of the runway 1 threshold in the aerial image; the 2025 orthoimage has the turnaround on the east side.",
+   "falloff": 2.0,
+   "ring": [
+    [
+     44.52925,
+     -72.614165
+    ],
+    [
+     44.529625,
+     -72.614165
+    ],
+    [
+     44.529673,
+     -72.6141
+    ],
+    [
+     44.529673,
+     -72.61392
+    ],
+    [
+     44.52925,
+     -72.61392
+    ]
+   ]
+  },
+  {
+   "name": "KMVL patch pale strip taxiway A 44.5369",
+   "why": "Pale strip 2 m wide along the east edge of taxiway A in the aerial image; no pavement there in the drawn airfield.",
+   "falloff": 1.5,
+   "ring": [
+    [
+     44.53678,
+     -72.615
+    ],
+    [
+     44.53694,
+     -72.615
+    ],
+    [
+     44.53694,
+     -72.61486
+    ],
+    [
+     44.53678,
+     -72.61486
+    ]
+   ]
+  },
+  {
+   "name": "KMVL site graded earth 2026-05-21",
+   "material": "r2-earth",
+   "priority": 6,
+   "bare": true,
+   "why": "Taxiway A extension under construction: graded earth between the hangar row and the runway verge, from the connector at s = 790 m south to s = 521 m in the runway frame. Project decision D-011. Outline read at 16 points; the southern 20 m lies in the image frame with four control points and is less certain.",
+   "falloff": 1.5,
+   "ring": [
+    [
+     44.536195964,
+     -72.615552341
+    ],
+    [
+     44.536218901,
+     -72.6144186
+    ],
+    [
+     44.53557141,
+     -72.614386602
+    ],
+    [
+     44.534851834,
+     -72.614358048
+    ],
+    [
+     44.534204089,
+     -72.614338647
+    ],
+    [
+     44.534085119,
+     -72.614434784
+    ],
+    [
+     44.534001108,
+     -72.614582737
+    ],
+    [
+     44.533952567,
+     -72.614757312
+    ],
+    [
+     44.533975473,
+     -72.614959937
+    ],
+    [
+     44.534052857,
+     -72.615139509
+    ],
+    [
+     44.534185229,
+     -72.615270834
+    ],
+    [
+     44.534381583,
+     -72.615354269
+    ],
+    [
+     44.534558674,
+     -72.615499976
+    ],
+    [
+     44.535008027,
+     -72.615536719
+    ],
+    [
+     44.535457889,
+     -72.615548267
+    ],
+    [
+     44.535818187,
+     -72.61553735
+    ]
+   ]
+  },
+  {
+   "name": "KMVL site stripped topsoil strip 2026-05-21",
+   "material": "r2-topsoil",
+   "priority": 7,
+   "bare": true,
+   "why": "Darker strip of stripped topsoil along the west side of the site, s = 589 to 662 m.",
+   "falloff": 2.0,
+   "ring": [
+    [
+     44.535206547,
+     -72.615513078
+    ],
+    [
+     44.53521037,
+     -72.615324121
+    ],
+    [
+     44.535012996,
+     -72.615291075
+    ],
+    [
+     44.534653463,
+     -72.6152642
+    ],
+    [
+     44.534553502,
+     -72.615310663
+    ],
+    [
+     44.534568178,
+     -72.615475139
+    ]
+   ]
+  }
+ ]
+}

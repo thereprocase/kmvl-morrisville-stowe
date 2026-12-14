@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModelInfo version="1.1" guid="{71141E01-EE88-592E-B453-6636276D08F3}">
+  <LODS>
+    <LOD ModelFile="kmvl-farm-house-red_LOD00.gltf" minSize="6" />
+    <LOD ModelFile="kmvl-farm-house-red_LOD01.gltf" />
+  </LODS>
+</ModelInfo>

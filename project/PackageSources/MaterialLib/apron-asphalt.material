@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Material Version="1.5.0" Name="apron-asphalt" Guid="{C3EC2F01-F78B-5F9C-B98E-8580F552D882}" SurfaceType="ASPHALT" Type="CODE_DIFFUSE" Metal="0.0" Rough="0.88" Opacity="1.0" BlendMode="Opaque" Context="Ground surface">
+  <TagList />
+  <FlagList />
+  <TextureList>
+    <Texture FileName="Textures\KMVL_APRON_ASPHALT_ALBEDO.PNG" Binding="MTL_BITMAP_DECAL0" />
+  </TextureList>
+  <Attributes>
+    <Diffuse Red="1" Green="1" Blue="1" />
+    <Emissive Red="0" Green="0" Blue="0" />
+    <UVOffset U="0" V="0" />
+    <UVScale U="1" V="1" />
+    <UVRotate>0</UVRotate>
+  </Attributes>
+</Material>

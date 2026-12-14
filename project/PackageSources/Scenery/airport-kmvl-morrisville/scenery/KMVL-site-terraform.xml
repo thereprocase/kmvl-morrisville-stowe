@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<FSData version="9.0">
+  <Polygon displayName="KMVL site gravel heap 1 swell" altitude="222.53">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A3444E83-FA61-53DB-BB1C-5419B728E0F9}"/>
+    <Attribute name="FlattenMode" guid="{065e9d4d-6984-4d2a-91fd-3c33c4f53b22}" type="UINT8" value="1"/>
+    <Attribute name="FlattenFalloff" guid="{5548fdb5-2267-4328-8e6f-fd0a45adec8f}" type="FLOAT32" value="7.20"/>
+    <Vertex lat="44.535745374" lon="-72.614500667"/>
+    <Vertex lat="44.535740221" lon="-72.614474338"/>
+    <Vertex lat="44.535716503" lon="-72.614456537"/>
+    <Vertex lat="44.535692289" lon="-72.614457266"/>
+    <Vertex lat="44.535667175" lon="-72.614471647"/>
+    <Vertex lat="44.535664725" lon="-72.614497467"/>
+    <Vertex lat="44.535677692" lon="-72.614525424"/>
+    <Vertex lat="44.535689165" lon="-72.614543852"/>
+    <Vertex lat="44.535719219" lon="-72.614557016"/>
+    <Vertex lat="44.535729825" lon="-72.614526352"/>
+  </Polygon>
+  <Polygon displayName="KMVL site gravel heap 2 swell" altitude="222.46">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DCFC7950-8A91-56F6-B8C2-98FD46634228}"/>
+    <Attribute name="FlattenMode" guid="{065e9d4d-6984-4d2a-91fd-3c33c4f53b22}" type="UINT8" value="1"/>
+    <Attribute name="FlattenFalloff" guid="{5548fdb5-2267-4328-8e6f-fd0a45adec8f}" type="FLOAT32" value="6.30"/>
+    <Vertex lat="44.535509714" lon="-72.614541744"/>
+    <Vertex lat="44.535509722" lon="-72.614523243"/>
+    <Vertex lat="44.535488653" lon="-72.614501919"/>
+    <Vertex lat="44.535466937" lon="-72.614506954"/>
+    <Vertex lat="44.535455109" lon="-72.614517615"/>
+    <Vertex lat="44.535436619" lon="-72.614538844"/>
+    <Vertex lat="44.535452252" lon="-72.614560177"/>
+    <Vertex lat="44.535468169" lon="-72.614574375"/>
+    <Vertex lat="44.535488002" lon="-72.614575202"/>
+    <Vertex lat="44.535499424" lon="-72.614566216"/>
+  </Polygon>
+  <Polygon displayName="KMVL site gravel heap 3 swell" altitude="222.44">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4C881970-E488-588E-860E-6BB650DB543F}"/>
+    <Attribute name="FlattenMode" guid="{065e9d4d-6984-4d2a-91fd-3c33c4f53b22}" type="UINT8" value="1"/>
+    <Attribute name="FlattenFalloff" guid="{5548fdb5-2267-4328-8e6f-fd0a45adec8f}" type="FLOAT32" value="5.85"/>
+    <Vertex lat="44.535079422" lon="-72.614499455"/>
+    <Vertex lat="44.535075831" lon="-72.614474971"/>
+    <Vertex lat="44.535057931" lon="-72.614467532"/>
+    <Vertex lat="44.535038305" lon="-72.614465162"/>
+    <Vertex lat="44.535024119" lon="-72.614481121"/>
+    <Vertex lat="44.535009415" lon="-72.614496677"/>
+    <Vertex lat="44.535016956" lon="-72.614522413"/>
+    <Vertex lat="44.535038402" lon="-72.614531694"/>
+    <Vertex lat="44.535055409" lon="-72.614538314"/>
+    <Vertex lat="44.535069039" lon="-72.614523729"/>
+  </Polygon>
+  <Polygon displayName="KMVL site soil heap 1 swell" altitude="224.99">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F35638B0-61B9-59BA-B76C-6F439945DCDC}"/>
+    <Attribute name="FlattenMode" guid="{065e9d4d-6984-4d2a-91fd-3c33c4f53b22}" type="UINT8" value="1"/>
+    <Attribute name="FlattenFalloff" guid="{5548fdb5-2267-4328-8e6f-fd0a45adec8f}" type="FLOAT32" value="6.30"/>
+    <Vertex lat="44.535449160" lon="-72.615396633"/>
+    <Vertex lat="44.535448704" lon="-72.615375275"/>
+    <Vertex lat="44.535429093" lon="-72.615356860"/>
+    <Vertex lat="44.535406320" lon="-72.615358536"/>
+    <Vertex lat="44.535385522" lon="-72.615368433"/>
+    <Vertex lat="44.535384052" lon="-72.615394050"/>
+    <Vertex lat="44.535383718" lon="-72.615410940"/>
+    <Vertex lat="44.535403286" lon="-72.615434301"/>
+    <Vertex lat="44.535425242" lon="-72.615430220"/>
+    <Vertex lat="44.535447952" lon="-72.615416333"/>
+  </Polygon>
+  <Polygon displayName="KMVL site soil heap 2 swell" altitude="223.71">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2FA72F3D-22B0-5A93-889E-2B76CEDE2ED7}"/>
+    <Attribute name="FlattenMode" guid="{065e9d4d-6984-4d2a-91fd-3c33c4f53b22}" type="UINT8" value="1"/>
+    <Attribute name="FlattenFalloff" guid="{5548fdb5-2267-4328-8e6f-fd0a45adec8f}" type="FLOAT32" value="5.40"/>
+    <Vertex lat="44.535595154" lon="-72.615238533"/>
+    <Vertex lat="44.535578609" lon="-72.615218325"/>
+    <Vertex lat="44.535564434" lon="-72.615205395"/>
+    <Vertex lat="44.535547120" lon="-72.615209176"/>
+    <Vertex lat="44.535532009" lon="-72.615211541"/>
+    <Vertex lat="44.535528170" lon="-72.615235875"/>
+    <Vertex lat="44.535526739" lon="-72.615255034"/>
+    <Vertex lat="44.535544993" lon="-72.615267037"/>
+    <Vertex lat="44.535561065" lon="-72.615267449"/>
+    <Vertex lat="44.535571194" lon="-72.615256789"/>
+  </Polygon>
+  <Polygon displayName="KMVL site soil heap 3 swell" altitude="223.54">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F7D0FAE3-56E7-5608-8BFD-7D1A47E8C2DC}"/>
+    <Attribute name="FlattenMode" guid="{065e9d4d-6984-4d2a-91fd-3c33c4f53b22}" type="UINT8" value="1"/>
+    <Attribute name="FlattenFalloff" guid="{5548fdb5-2267-4328-8e6f-fd0a45adec8f}" type="FLOAT32" value="4.50"/>
+    <Vertex lat="44.535979788" lon="-72.615316832"/>
+    <Vertex lat="44.535977516" lon="-72.615301285"/>
+    <Vertex lat="44.535968338" lon="-72.615286709"/>
+    <Vertex lat="44.535950092" lon="-72.615295381"/>
+    <Vertex lat="44.535935985" lon="-72.615299480"/>
+    <Vertex lat="44.535934756" lon="-72.615315045"/>
+    <Vertex lat="44.535939435" lon="-72.615330768"/>
+    <Vertex lat="44.535950481" lon="-72.615343725"/>
+    <Vertex lat="44.535965577" lon="-72.615344984"/>
+    <Vertex lat="44.535978033" lon="-72.615332821"/>
+  </Polygon>
+  <Polygon displayName="KMVL site trench" altitude="221.42">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{AD8355F2-D110-5127-B33F-C80D75793C3A}"/>
+    <Attribute name="FlattenMode" guid="{065e9d4d-6984-4d2a-91fd-3c33c4f53b22}" type="UINT8" value="1"/>
+    <Attribute name="FlattenFalloff" guid="{5548fdb5-2267-4328-8e6f-fd0a45adec8f}" type="FLOAT32" value="1.20"/>
+    <Vertex lat="44.535616204" lon="-72.614842240"/>
+    <Vertex lat="44.535616968" lon="-72.614804449"/>
+    <Vertex lat="44.535275042" lon="-72.614797184"/>
+    <Vertex lat="44.535274278" lon="-72.614834975"/>
+  </Polygon>
+</FSData>

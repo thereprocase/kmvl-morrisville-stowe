@@ -1,0 +1,210 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <Polygon displayName="KMVL terminal west-lot-north" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{455B636A-A222-5423-AC52-D23896FF836A}"/>
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="85"/>
+    <Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="0"/>
+    <Vertex lat="44.537042735" lon="-72.616615393"/>
+    <Vertex lat="44.537053591" lon="-72.616595687"/>
+    <Vertex lat="44.537056405" lon="-72.616595572"/>
+    <Vertex lat="44.537064447" lon="-72.616575981"/>
+    <Vertex lat="44.537064125" lon="-72.616560583"/>
+    <Vertex lat="44.537055441" lon="-72.616549379"/>
+    <Vertex lat="44.537049410" lon="-72.616530362"/>
+    <Vertex lat="44.537040886" lon="-72.616526858"/>
+    <Vertex lat="44.537026975" lon="-72.616535131"/>
+    <Vertex lat="44.537021346" lon="-72.616535360"/>
+    <Vertex lat="44.537010490" lon="-72.616555067"/>
+    <Vertex lat="44.537016280" lon="-72.616562536"/>
+    <Vertex lat="44.537013707" lon="-72.616574199"/>
+    <Vertex lat="44.537019818" lon="-72.616597065"/>
+    <Vertex lat="44.537017164" lon="-72.616604879"/>
+    <Vertex lat="44.537034292" lon="-72.616615738"/>
+  </Polygon>
+  <Polygon displayName="KMVL terminal west-lot-north-small" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{48D957C1-D3B0-52D4-A5CB-47FF39F8B2AB}"/>
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="85"/>
+    <Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="0"/>
+    <Vertex lat="44.536980415" lon="-72.616598674"/>
+    <Vertex lat="44.536988778" lon="-72.616594480"/>
+    <Vertex lat="44.536994166" lon="-72.616582702"/>
+    <Vertex lat="44.536993925" lon="-72.616571154"/>
+    <Vertex lat="44.536993764" lon="-72.616563455"/>
+    <Vertex lat="44.536979692" lon="-72.616564029"/>
+    <Vertex lat="44.536987573" lon="-72.616536739"/>
+    <Vertex lat="44.536978888" lon="-72.616525535"/>
+    <Vertex lat="44.536973420" lon="-72.616533464"/>
+    <Vertex lat="44.536962404" lon="-72.616545472"/>
+    <Vertex lat="44.536962484" lon="-72.616549321"/>
+    <Vertex lat="44.536959991" lon="-72.616564833"/>
+    <Vertex lat="44.536957337" lon="-72.616572647"/>
+    <Vertex lat="44.536965941" lon="-72.616580001"/>
+    <Vertex lat="44.536968836" lon="-72.616583736"/>
+    <Vertex lat="44.536971972" lon="-72.616599018"/>
+  </Polygon>
+  <Polygon displayName="KMVL terminal west-lot-south" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DEB37E7E-8994-57BC-A937-0CB7D0A0648C}"/>
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="85"/>
+    <Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="0"/>
+    <Vertex lat="44.536587600" lon="-72.616537654"/>
+    <Vertex lat="44.536601672" lon="-72.616537079"/>
+    <Vertex lat="44.536615343" lon="-72.616517258"/>
+    <Vertex lat="44.536626279" lon="-72.616501401"/>
+    <Vertex lat="44.536614780" lon="-72.616490313"/>
+    <Vertex lat="44.536605774" lon="-72.616463712"/>
+    <Vertex lat="44.536597090" lon="-72.616452508"/>
+    <Vertex lat="44.536582857" lon="-72.616445384"/>
+    <Vertex lat="44.536574333" lon="-72.616441879"/>
+    <Vertex lat="44.536560502" lon="-72.616454002"/>
+    <Vertex lat="44.536546832" lon="-72.616473823"/>
+    <Vertex lat="44.536544178" lon="-72.616481636"/>
+    <Vertex lat="44.536547635" lon="-72.616512316"/>
+    <Vertex lat="44.536559134" lon="-72.616523405"/>
+    <Vertex lat="44.536564924" lon="-72.616530874"/>
+    <Vertex lat="44.536579157" lon="-72.616537998"/>
+  </Polygon>
+  <Polygon displayName="KMVL terminal terminal-northwest" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{70126F77-C3DC-5B37-8167-D1A9F30CBB4B}"/>
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="85"/>
+    <Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="0"/>
+    <Vertex lat="44.537045394" lon="-72.615933363"/>
+    <Vertex lat="44.537053676" lon="-72.615925320"/>
+    <Vertex lat="44.537070000" lon="-72.615897685"/>
+    <Vertex lat="44.537069759" lon="-72.615886137"/>
+    <Vertex lat="44.537069035" lon="-72.615851492"/>
+    <Vertex lat="44.537063004" lon="-72.615832475"/>
+    <Vertex lat="44.537051264" lon="-72.615809839"/>
+    <Vertex lat="44.537039765" lon="-72.615798750"/>
+    <Vertex lat="44.537028427" lon="-72.615795360"/>
+    <Vertex lat="44.537006394" lon="-72.615819376"/>
+    <Vertex lat="44.537001167" lon="-72.615838853"/>
+    <Vertex lat="44.537001730" lon="-72.615865798"/>
+    <Vertex lat="44.536999076" lon="-72.615873612"/>
+    <Vertex lat="44.536999880" lon="-72.615912106"/>
+    <Vertex lat="44.537011460" lon="-72.615927044"/>
+    <Vertex lat="44.537020064" lon="-72.615934398"/>
+  </Polygon>
+  <Polygon displayName="KMVL terminal terminal-north-central" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{03149E21-BD93-55BE-AECA-B22F7BEF4D38}"/>
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="85"/>
+    <Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="0"/>
+    <Vertex lat="44.536903707" lon="-72.615892916"/>
+    <Vertex lat="44.536911909" lon="-72.615881023"/>
+    <Vertex lat="44.536914562" lon="-72.615873210"/>
+    <Vertex lat="44.536919950" lon="-72.615861432"/>
+    <Vertex lat="44.536919709" lon="-72.615849884"/>
+    <Vertex lat="44.536919548" lon="-72.615842185"/>
+    <Vertex lat="44.536910944" lon="-72.615834831"/>
+    <Vertex lat="44.536899606" lon="-72.615831441"/>
+    <Vertex lat="44.536896791" lon="-72.615831556"/>
+    <Vertex lat="44.536888429" lon="-72.615835750"/>
+    <Vertex lat="44.536880226" lon="-72.615847643"/>
+    <Vertex lat="44.536874758" lon="-72.615855572"/>
+    <Vertex lat="44.536877894" lon="-72.615870854"/>
+    <Vertex lat="44.536880950" lon="-72.615882287"/>
+    <Vertex lat="44.536881030" lon="-72.615886137"/>
+    <Vertex lat="44.536892369" lon="-72.615889526"/>
+  </Polygon>
+  <Polygon displayName="KMVL terminal terminal-northeast" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D3EE5105-3BBA-5F6C-80F6-76A166799534}"/>
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="85"/>
+    <Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="0"/>
+    <Vertex lat="44.536872185" lon="-72.615732392"/>
+    <Vertex lat="44.536880468" lon="-72.615724348"/>
+    <Vertex lat="44.536888911" lon="-72.615724004"/>
+    <Vertex lat="44.536891324" lon="-72.615704642"/>
+    <Vertex lat="44.536888348" lon="-72.615697058"/>
+    <Vertex lat="44.536882478" lon="-72.615685740"/>
+    <Vertex lat="44.536879584" lon="-72.615682005"/>
+    <Vertex lat="44.536868567" lon="-72.615694013"/>
+    <Vertex lat="44.536862456" lon="-72.615671147"/>
+    <Vertex lat="44.536854334" lon="-72.615686889"/>
+    <Vertex lat="44.536845971" lon="-72.615691083"/>
+    <Vertex lat="44.536843237" lon="-72.615695047"/>
+    <Vertex lat="44.536840664" lon="-72.615706710"/>
+    <Vertex lat="44.536846775" lon="-72.615729577"/>
+    <Vertex lat="44.536852565" lon="-72.615737045"/>
+    <Vertex lat="44.536863581" lon="-72.615725038"/>
+  </Polygon>
+  <Polygon displayName="KMVL terminal drive-island-north" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{ED1565EE-532A-5593-9586-1340260ABAA2}"/>
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="85"/>
+    <Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="0"/>
+    <Vertex lat="44.536273269" lon="-72.616323179"/>
+    <Vertex lat="44.536273189" lon="-72.616319330"/>
+    <Vertex lat="44.536278737" lon="-72.616315251"/>
+    <Vertex lat="44.536278657" lon="-72.616311401"/>
+    <Vertex lat="44.536275762" lon="-72.616307667"/>
+    <Vertex lat="44.536278415" lon="-72.616299853"/>
+    <Vertex lat="44.536275601" lon="-72.616299968"/>
+    <Vertex lat="44.536269972" lon="-72.616300198"/>
+    <Vertex lat="44.536267158" lon="-72.616300313"/>
+    <Vertex lat="44.536267238" lon="-72.616304162"/>
+    <Vertex lat="44.536261609" lon="-72.616304392"/>
+    <Vertex lat="44.536261690" lon="-72.616308241"/>
+    <Vertex lat="44.536258956" lon="-72.616312205"/>
+    <Vertex lat="44.536261850" lon="-72.616315940"/>
+    <Vertex lat="44.536264745" lon="-72.616319674"/>
+    <Vertex lat="44.536267640" lon="-72.616323409"/>
+  </Polygon>
+  <Polygon displayName="KMVL terminal drive-island-south" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{682CF08D-B143-5C1F-8EBE-878D1B738DD4}"/>
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="85"/>
+    <Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="0"/>
+    <Vertex lat="44.536225745" lon="-72.616340529"/>
+    <Vertex lat="44.536231213" lon="-72.616332601"/>
+    <Vertex lat="44.536244964" lon="-72.616316629"/>
+    <Vertex lat="44.536250351" lon="-72.616304851"/>
+    <Vertex lat="44.536244160" lon="-72.616278136"/>
+    <Vertex lat="44.536235636" lon="-72.616274631"/>
+    <Vertex lat="44.536224218" lon="-72.616267392"/>
+    <Vertex lat="44.536214890" lon="-72.616225394"/>
+    <Vertex lat="44.536200898" lon="-72.616229818"/>
+    <Vertex lat="44.536198164" lon="-72.616233782"/>
+    <Vertex lat="44.536187308" lon="-72.616253488"/>
+    <Vertex lat="44.536196475" lon="-72.616287788"/>
+    <Vertex lat="44.536196716" lon="-72.616299336"/>
+    <Vertex lat="44.536188675" lon="-72.616318927"/>
+    <Vertex lat="44.536197359" lon="-72.616330130"/>
+    <Vertex lat="44.536214407" lon="-72.616337140"/>
+  </Polygon>
+  <Polygon displayName="KMVL terminal drive-east" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{33F2523C-DDBD-563A-A086-2AD35E8593E3}"/>
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="31"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="85"/>
+    <Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="0"/>
+    <Vertex lat="44.536129091" lon="-72.616028561"/>
+    <Vertex lat="44.536137374" lon="-72.616020518"/>
+    <Vertex lat="44.536142842" lon="-72.616012589"/>
+    <Vertex lat="44.536150963" lon="-72.615996847"/>
+    <Vertex lat="44.536153456" lon="-72.615981335"/>
+    <Vertex lat="44.536150561" lon="-72.615977601"/>
+    <Vertex lat="44.536144772" lon="-72.615970132"/>
+    <Vertex lat="44.536133514" lon="-72.615970592"/>
+    <Vertex lat="44.536119442" lon="-72.615971166"/>
+    <Vertex lat="44.536111079" lon="-72.615975360"/>
+    <Vertex lat="44.536105611" lon="-72.615983289"/>
+    <Vertex lat="44.536100223" lon="-72.615995066"/>
+    <Vertex lat="44.536100464" lon="-72.616006614"/>
+    <Vertex lat="44.536106254" lon="-72.616014083"/>
+    <Vertex lat="44.536112044" lon="-72.616021552"/>
+    <Vertex lat="44.536126277" lon="-72.616028676"/>
+  </Polygon>
+</FSData>

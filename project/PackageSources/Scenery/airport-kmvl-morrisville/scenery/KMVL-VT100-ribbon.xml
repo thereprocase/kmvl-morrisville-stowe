@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<FSData version="9.0">
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-01" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5166679625" lon="-72.6213380932" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{EF8F8925-4D41-589A-8345-3ACCAB350E90}">
+      <LibraryObject name="{B524BE90-2F69-5569-8013-18B85E90D9F3}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-02" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5191128241" lon="-72.6201688242" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{96788026-60B6-5116-80A9-BD37C1AD5BEE}">
+      <LibraryObject name="{9E6BDB52-85C2-5157-9A9A-E3857C9BF6A0}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-03" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5216886585" lon="-72.6197976235" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{20440FAF-D2BA-50BF-B48A-B95D26F54011}">
+      <LibraryObject name="{D02B93D8-4870-5794-9F96-D52F64B51A08}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-04" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5242376720" lon="-72.6191958893" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{A640E127-150E-5FDA-B158-406530CD57E6}">
+      <LibraryObject name="{C3CFCF16-35BD-5F1B-8FEE-E9D6C2FEEB67}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-05" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5266814497" lon="-72.6179984123" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{88F2963A-7138-597A-9684-495500C023C4}">
+      <LibraryObject name="{F6838CBF-8EDF-5C96-82C8-4AC4AB8E0AF9}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-06" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5290902001" lon="-72.6166620691" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{B9B84AAE-DF5F-5BCE-911E-A8CE30113FB1}">
+      <LibraryObject name="{5FFA0003-6307-5114-A6F2-24DF77485F3D}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-07" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5316185547" lon="-72.6158968556" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{75FEC222-FC35-57D0-A298-BEF58E109D40}">
+      <LibraryObject name="{28E5A643-839B-5E29-A29A-C32FB0186B04}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-08" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5341926157" lon="-72.6160620389" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{11AD565A-6E8B-5E19-8B20-3C9DF21CD441}">
+      <LibraryObject name="{649D1CB1-DFC8-5E96-846F-C16CC62271A0}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-09" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5367437838" lon="-72.6166986915" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{C4DBA207-1910-5F9B-9643-B377D327EFDA}">
+      <LibraryObject name="{2365B61D-9E65-5A36-B07F-73CAB7A87910}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-10" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5392947614" lon="-72.6173376257" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{C4C6AA1A-B846-56D3-97B2-D9C33AC378D2}">
+      <LibraryObject name="{73803AF0-8A2E-51BD-8E21-AA7624AEF4B8}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-11" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5418444797" lon="-72.6179864158" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{263C8433-639F-5A08-8828-9D10FBAF5284}">
+      <LibraryObject name="{7D1D7258-EFD3-5157-9542-8D4DA8FC08FF}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-12" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5449860870" lon="-72.6176930595" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{8E2E435D-65A7-5FB0-B400-444D7BC9F616}">
+      <LibraryObject name="{11F0D453-1F5E-5355-AA41-8935BC513BF5}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-13" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5473605130" lon="-72.6162799980" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{C2019428-E057-57F0-B260-6263E7203E06}">
+      <LibraryObject name="{33E7DFAD-D46E-58BD-A4AA-AC72213CB405}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-14" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5499288182" lon="-72.6156802989" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{550ED4DB-3EA0-51E7-87D3-9DB38E8CBBF0}">
+      <LibraryObject name="{E78A1E2A-7A76-5206-8074-6974C9C640FE}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+  <ProjectedMesh displayName="kmvl-vt100-ribbon-15" drawOrder="MARKING" priority="1" surface="ASPHALT" groundMerging="FALSE">
+    <SceneryObject lat="44.5524672827" lon="-72.6148695473" heading="180" alt="0" altitudeIsAgl="TRUE" pitch="0" bank="0" imageComplexity="NORMAL" snapToGround="TRUE" snapToNormal="FALSE" instanceId="{A60C16C4-D2F9-592F-9B39-440D9273FC66}">
+      <LibraryObject name="{3E2F002E-DC8F-576B-A8CB-72BF8D02FA45}" scale="1"/>
+    </SceneryObject>
+  </ProjectedMesh>
+</FSData>

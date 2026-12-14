@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <Polygon displayName="KMVL building suppression north yard and terminal" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{32C0C0D1-0300-59C5-A8E1-1D2C0D615948}"/>
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+    <Vertex lat="44.538953246" lon="-72.616326670"/>
+    <Vertex lat="44.538952743" lon="-72.615537595"/>
+    <Vertex lat="44.538516122" lon="-72.615533704"/>
+    <Vertex lat="44.538274526" lon="-72.615533813"/>
+    <Vertex lat="44.538262795" lon="-72.615394810"/>
+    <Vertex lat="44.536603661" lon="-72.615420091"/>
+    <Vertex lat="44.536606869" lon="-72.615886175"/>
+    <Vertex lat="44.537101721" lon="-72.615914571"/>
+    <Vertex lat="44.537139930" lon="-72.616491028"/>
+    <Vertex lat="44.537387409" lon="-72.616589040"/>
+    <Vertex lat="44.537599998" lon="-72.616748394"/>
+    <Vertex lat="44.538528558" lon="-72.616776594"/>
+    <Vertex lat="44.538537017" lon="-72.616347300"/>
+  </Polygon>
+  <Polygon displayName="KMVL building suppression southern hangars" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{80665784-0A9A-50EA-95A3-CAD5AD47B3D0}"/>
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+    <Vertex lat="44.536327493" lon="-72.615980336"/>
+    <Vertex lat="44.536327285" lon="-72.615653258"/>
+    <Vertex lat="44.535806225" lon="-72.615608521"/>
+    <Vertex lat="44.535739204" lon="-72.615494074"/>
+    <Vertex lat="44.535517986" lon="-72.615498262"/>
+    <Vertex lat="44.535512488" lon="-72.616005235"/>
+    <Vertex lat="44.535780281" lon="-72.616005114"/>
+    <Vertex lat="44.535919978" lon="-72.615972343"/>
+  </Polygon>
+</FSData>

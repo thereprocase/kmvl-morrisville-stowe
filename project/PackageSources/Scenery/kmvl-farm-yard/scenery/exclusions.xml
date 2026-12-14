@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FSData version="9.0">
+  <Polygon displayName="KMVL farm yard generated-building suppression" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8F81DB25-3A3E-56E5-87D6-653462436DA7}"/>
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+    <Vertex lat="44.541900" lon="-72.617100"/>
+    <Vertex lat="44.541900" lon="-72.615000"/>
+    <Vertex lat="44.539900" lon="-72.615000"/>
+    <Vertex lat="44.539900" lon="-72.617100"/>
+  </Polygon>
+</FSData>

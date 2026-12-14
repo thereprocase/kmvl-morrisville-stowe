@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <ExclusionRectangle latitudeMinimum="44.538029085" latitudeMaximum="44.538043483" longitudeMinimum="-72.615259351" longitudeMaximum="-72.615239221" excludeSimObjects="TRUE" excludeLibraryObjects="TRUE" />
+  <ExclusionRectangle latitudeMinimum="44.537814078" latitudeMaximum="44.537828476" longitudeMinimum="-72.615254242" longitudeMaximum="-72.615234112" excludeSimObjects="TRUE" excludeLibraryObjects="TRUE" />
+  <ExclusionRectangle latitudeMinimum="44.538448252" latitudeMaximum="44.538462650" longitudeMinimum="-72.615267937" longitudeMaximum="-72.615247807" excludeSimObjects="TRUE" excludeLibraryObjects="TRUE" />
+  <ExclusionRectangle latitudeMinimum="44.537610931" latitudeMaximum="44.537625330" longitudeMinimum="-72.615262088" longitudeMaximum="-72.615241958" excludeSimObjects="TRUE" excludeLibraryObjects="TRUE" />
+  <ExclusionRectangle latitudeMinimum="44.538239357" latitudeMaximum="44.538253755" longitudeMinimum="-72.615263369" longitudeMaximum="-72.615243239" excludeSimObjects="TRUE" excludeLibraryObjects="TRUE" />
+</FSData>
