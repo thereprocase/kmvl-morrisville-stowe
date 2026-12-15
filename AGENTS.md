@@ -14,7 +14,8 @@ This repository holds the Microsoft Flight Simulator 2024 scenery of Morrisville
 
 ## Build
 
-- `python tools/build.py` (versions in `requirements.txt`). It ends with `tools/check.py`, which must pass.
+- `python tools/build.py` (versions in `requirements.txt`) must pass, including its manifest check. After changing
+  a generator, run `python tools/build.py --update-manifest` and commit the new manifest with the change.
 - After a rebuild, commit the changed `build-manifest.json` together with the change that caused it.
 - `tools/farm_buildings.py` runs in Blender 5.1 and is not part of the build; its output is tracked.
 - The simulator step is manual: open `project/KMVL.xml` in the Project Editor (DevMode) and choose Build All.

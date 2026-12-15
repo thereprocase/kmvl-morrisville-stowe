@@ -1,8 +1,9 @@
 """One entry point for the generated part of the scenery.
 
-  python tools/build.py
+  python tools/build.py                    build, then check the outputs against build-manifest.json
+  python tools/build.py --update-manifest  build, then rewrite build-manifest.json (after changing a generator)
 
-Runs the generators in order, then writes build-manifest.json and runs tools/check.py. Every generator here
+Runs the generators in order, then checks or rewrites build-manifest.json and runs tools/check.py. Every generator here
 is deterministic (fixed seeds): a run on a clean checkout gives the same bytes as the published build, which
 `python tools/make_manifest.py --check` confirms.
 
@@ -38,7 +39,10 @@ from make_manifest import generated_paths          # noqa: E402
 for name in generated_paths():
     (ROOT / name).parent.mkdir(parents=True, exist_ok=True)
 
-for step in STEPS + [["make_manifest.py"], ["check.py"]]:
+# Without --update-manifest the outputs are compared with the committed manifest, so a build that does not
+# reproduce the published files fails here instead of silently rewriting the record.
+manifest_step = ["make_manifest.py"] if "--update-manifest" in sys.argv else ["make_manifest.py", "--check"]
+for step in STEPS + [manifest_step, ["check.py"]]:
     command = [sys.executable, "-X", "utf8", str(ROOT / "tools" / step[0]), *step[1:]]
     print(">", " ".join(["python", "tools/" + step[0], *step[1:]]), flush=True)
     subprocess.run(command, check=True, cwd=ROOT)

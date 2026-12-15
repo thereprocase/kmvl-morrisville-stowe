@@ -92,9 +92,10 @@ The other models were made by hand in Blender and are included as exported glTF 
 
 ## Build
 
-- `python tools/build.py` runs the generators, writes `build-manifest.json` and runs `tools/check.py`
-  (Python 3.12; versions in `requirements.txt`). The generators are deterministic, so
-  `python tools/make_manifest.py --check` confirms that your files are the published ones.
+- `python tools/build.py` runs the generators, checks the outputs against `build-manifest.json` and runs
+  `tools/check.py`; after changing a generator use `python tools/build.py --update-manifest` and commit the
+  new manifest with the change (Python 3.12; versions in `requirements.txt`). The generators are
+  deterministic, so a build on a clean checkout reproduces the published files and the check passes.
 - Then open `project/KMVL.xml` in the simulator's Project Editor (DevMode) and choose Build All, or build it
   with `fspackagetool.exe`.
 
