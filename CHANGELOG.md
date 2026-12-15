@@ -16,6 +16,8 @@ No change to the scenery itself.
   each with size, checksum and triangle or pixel counts; `tools/build.py` regenerates them and
   `tools/check.py` runs the checks. All 81 generated files regenerate byte for byte from the scripts. The farm
   buildings (Blender) stay tracked: their export is not byte-stable.
+- Generators write text files with LF line endings on every platform, and `.gitattributes` keeps tracked
+  text files LF, so the manifest holds on any operating system and a rebuild leaves the tree clean.
 - Guide for people and agents at the top of the README; `AGENTS.md`, `CONTRIBUTING.md` and `CLAIMS.md` added.
 - The package definition carries the version from `VERSION`.
 

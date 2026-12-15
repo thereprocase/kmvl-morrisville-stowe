@@ -30,7 +30,7 @@ NS = uuid.UUID("6f1d3f0a-3c55-5e0a-9a51-2f4c1b0e7d11")
 DATUM = 29.2          # project heightmap (ellipsoidal) to simulator altitude, measured by stereo from simulator captures at this site
 EMPTY = "<?xml version='1.0' encoding='UTF-8'?>\n<FSData version=\"9.0\">\n  </FSData>\n"
 if "--remove" in sys.argv:
-    out.write_text(EMPTY)
+    out.write_text(EMPTY, encoding="utf-8", newline="\n")
     print("site terraforming removed")
     sys.exit()
 
@@ -105,5 +105,5 @@ else:
     (sa, ca), (sb, cb) = L.TRENCH
     rows += polygon("KMVL site trench", [(sa, ca - 1.5), (sa, ca + 1.5), (sb, cb + 1.5), (sb, cb - 1.5)], ground((sa + sb) / 2, ca) - 1.5, 1.2, mode)
 rows.append("</FSData>")
-out.write_text("\n".join(rows) + "\n")
+out.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
 print(f"wrote {sum(r.startswith('  <Polygon') for r in rows)} terraforming polygons to {out.name}")

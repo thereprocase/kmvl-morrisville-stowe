@@ -169,7 +169,7 @@ rgba = np.dstack([np.clip(colour, 0, 1), alpha[..., None] if alpha.ndim == 2 els
 image = Image.fromarray(np.uint8(np.rint(rgba * 255)), "RGBA")
 texture = project / "ModelLib" / "texture"
 image.save(texture / f"{NAME}.png")          # the picture itself; --mesh-only is not offered: 2 minutes
-(texture / f"{NAME}.png.xml").write_text("<?xml version='1.0' encoding='utf-8'?>\n<BitmapConfiguration>\n  <BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n")
+(texture / f"{NAME}.png.xml").write_text("<?xml version='1.0' encoding='utf-8'?>\n<BitmapConfiguration>\n  <BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n", newline="\n")
 if "--preview" in sys.argv:
     bg = Image.new("RGB", (W, H), (96, 104, 74))
     bg.paste(image, (0, 0), image)
@@ -239,7 +239,7 @@ d = 0.32 * (fine + 0.16 * pebbles - 0.14 * pits)
 # light gives for an sRGB value of 0.5 (0.21 linear). 0.735 sRGB is 0.5 linear.
 d = np.clip(0.735 + d - d.mean(), 0, 1)
 Image.fromarray(np.uint8(np.dstack([d, d * 0.992, d * 0.975]) * 255)).save(texture / f"{DETAIL}.png")
-(texture / f"{DETAIL}.png.xml").write_text("<BitmapConfiguration><BitmapSlot>MTL_BITMAP_ADD_DECAL0</BitmapSlot></BitmapConfiguration>\n")
+(texture / f"{DETAIL}.png.xml").write_text("<BitmapConfiguration><BitmapSlot>MTL_BITMAP_ADD_DECAL0</BitmapSlot></BitmapConfiguration>\n", encoding="utf-8", newline="\n")
 gltf = dict(asset=dict(version="2.0", generator="KMVL make_site.py"), scene=0, scenes=[dict(nodes=[0])], nodes=[dict(mesh=0)],
             extensionsUsed=["ASOBO_material_detail_map"],
             materials=[dict(name="KMVL construction site ground", alphaMode="BLEND", doubleSided=True,
@@ -252,8 +252,8 @@ gltf = dict(asset=dict(version="2.0", generator="KMVL make_site.py"), scene=0, s
 model = project / "ModelLib" / NAME
 model.mkdir(parents=True, exist_ok=True)
 (model / f"{NAME}.bin").write_bytes(binary)
-(model / f"{NAME}.gltf").write_text(json.dumps(gltf, indent=2) + "\n")
-(model / f"{NAME}.xml").write_text(f"<?xml version='1.0' encoding='UTF-8'?>\n<ModelInfo version=\"1.1\" guid=\"{guid(NAME)}\">\n  <LODS>\n    <LOD ModelFile=\"{NAME}.gltf\"/>\n  </LODS>\n</ModelInfo>\n")
+(model / f"{NAME}.gltf").write_text(json.dumps(gltf, indent=2) + "\n", encoding="utf-8", newline="\n")
+(model / f"{NAME}.xml").write_text(f"<?xml version='1.0' encoding='UTF-8'?>\n<ModelInfo version=\"1.1\" guid=\"{guid(NAME)}\">\n  <LODS>\n    <LOD ModelFile=\"{NAME}.gltf\"/>\n  </LODS>\n</ModelInfo>\n", newline="\n")
 lat, lon = LAT0 + an / M_LAT, LON0 + ae / M_LON
 # The mesh belongs to the airport: written as its own scenery file it compiled but did not draw over the
 # airport's aprons; the project's other projected meshes over airport

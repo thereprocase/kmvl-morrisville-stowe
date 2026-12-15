@@ -51,7 +51,7 @@ def texture(name, base, spread, seed):
     # (up-d.jpg, up-d3.jpg); the foot is a thin opaque flare in the colour of the ground.
     Image.fromarray(np.uint8(np.clip(rgb, 0, 1) * 255)).save(project / "ModelLib" / "texture" / f"{name}.png")
     (project / "ModelLib" / "texture" / f"{name}.png.xml").write_text(
-        "<?xml version='1.0' encoding='utf-8'?>\n<BitmapConfiguration>\n  <BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n")
+        "<?xml version='1.0' encoding='utf-8'?>\n<BitmapConfiguration>\n  <BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n", newline="\n")
 
 
 def heap(name, ra, rb, height, tex, seed, suffix_=""):
@@ -114,8 +114,8 @@ def heap(name, ra, rb, height, tex, seed, suffix_=""):
     folder = project / "ModelLib" / name
     folder.mkdir(parents=True, exist_ok=True)
     (folder / f"{name}.bin").write_bytes(binary)
-    (folder / f"{name}.gltf").write_text(json.dumps(gltf, indent=2) + "\n")
-    (folder / f"{name}.xml").write_text(f"<?xml version='1.0' encoding='UTF-8'?>\n<ModelInfo version=\"1.1\" guid=\"{guid(name)}\">\n  <LODS>\n    <LOD ModelFile=\"{name}.gltf\"/>\n  </LODS>\n</ModelInfo>\n")
+    (folder / f"{name}.gltf").write_text(json.dumps(gltf, indent=2) + "\n", encoding="utf-8", newline="\n")
+    (folder / f"{name}.xml").write_text(f"<?xml version='1.0' encoding='UTF-8'?>\n<ModelInfo version=\"1.1\" guid=\"{guid(name)}\">\n  <LODS>\n    <LOD ModelFile=\"{name}.gltf\"/>\n  </LODS>\n</ModelInfo>\n", newline="\n")
     return len(tris)
 
 
@@ -136,7 +136,7 @@ def grain(sigma):
 d = np.clip(0.735 + 0.4 * (0.06 * grain(18) + 0.07 * grain(6) + 0.08 * grain(2) + 0.07 * grain(0.8) + 0.16 * np.clip((grain(1.2) - 1.8) / 0.6, 0, 1)
             - 0.13 * np.clip((grain(1.6) - 1.8) / 0.7, 0, 1)), 0, 1)
 Image.fromarray(np.uint8(np.dstack([d, d * 0.992, d * 0.975]) * 255)).save(project / "ModelLib" / "texture" / f"kmvl-site-heap-grain-detail{suffix}.png")
-(project / "ModelLib" / "texture" / f"kmvl-site-heap-grain-detail{suffix}.png.xml").write_text("<BitmapConfiguration><BitmapSlot>MTL_BITMAP_ADD_DECAL0</BitmapSlot></BitmapConfiguration>\n")
+(project / "ModelLib" / "texture" / f"kmvl-site-heap-grain-detail{suffix}.png.xml").write_text("<BitmapConfiguration><BitmapSlot>MTL_BITMAP_ADD_DECAL0</BitmapSlot></BitmapConfiguration>\n", encoding="utf-8", newline="\n")
 rows, total = [f"  {BEGIN}"], 0
 rng = np.random.default_rng(20260521)
 for kind, items, tex, hfac in (("gravel", L.GRAVEL_PILES, f"kmvl-site-gravel{suffix}", 0.30), ("soil", L.SOIL_MOUNDS, f"kmvl-site-soil{suffix}", 0.27)):

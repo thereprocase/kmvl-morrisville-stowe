@@ -317,7 +317,7 @@ def write_material(name, surface, rough, texture, detile_m=0.0):
     stem = name.upper().replace("-", "_")
     Image.fromarray(np.uint8(np.rint(255 * texture))).save(lib / "Textures" / f"{stem}_ALBEDO.PNG")
     (lib / "Textures" / f"{stem}_ALBEDO.PNG.xml").write_text(
-        "<?xml version='1.0' encoding='utf-8'?>\n<BitmapConfiguration>\n  <BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n")
+        "<?xml version='1.0' encoding='utf-8'?>\n<BitmapConfiguration>\n  <BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n", newline="\n")
     extra = [0, 0, 0, 0, 0.1, 20, 1, 0.24, 1, 1, 1, 1, 25.0 / detile_m if detile_m else 0, 1, 1, 20, 0, 0, 0, 0, 0, 0, 0, 0]
     params = "".join(f'\n\t\t\t<Parameter Value="{v:.6f}"/>' for v in extra)
     (lib / f"{name}.material").write_text(f"""<Material Version="1.5.0" Name="{name}" Guid="{guid(name)}" Context="Ground surface" SurfaceType="{surface}" Type="CODE_DIFFUSE" Metal="0.000000" Rough="{rough:.6f}" Opacity="1.000000" BlendMode="Alpha Blend">
@@ -340,7 +340,7 @@ def write_material(name, surface, rough, texture, detile_m=0.0):
 \t\t</ExtraParameters>
 \t</Attributes>
 </Material>
-""")
+""", encoding="utf-8", newline="\n")
 
 
 def remove_generated(prefix, keep):
@@ -697,7 +697,7 @@ def write_polygons(preview):
                                MaterialFalloff=1.6, MaterialOpacity=to, Layer=4)
                 shapes.append(("island", ring))
     out.append("</FSData>")
-    (scenery / "surfaces.xml").write_text("\n".join(out) + "\n", encoding="utf-8")
+    (scenery / "surfaces.xml").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
     print("polygons", {k: sum(1 for s in shapes if s[0] == k) for k in ("turf", "gravel", "island")}, "vertices", sum(len(s[1]) for s in shapes))
     if preview:
         from PIL import ImageDraw
