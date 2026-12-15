@@ -8,6 +8,17 @@ work in progress and any release may change how it looks. The version is in `VER
 - MINOR: new or visibly changed content (new objects, ground, paint, lighting).
 - MAJOR: a change that needs action from the user (package renamed, dependencies changed).
 
+## 0.5.1 - 2026-12-14
+
+No change to the scenery itself.
+
+- Repository: files written by the generators are no longer in version control. `build-manifest.json` lists
+  each with size, checksum and triangle or pixel counts; `tools/build.py` regenerates them and
+  `tools/check.py` runs the checks. All 81 generated files regenerate byte for byte from the scripts. The farm
+  buildings (Blender) stay tracked: their export is not byte-stable.
+- Guide for people and agents at the top of the README; `AGENTS.md`, `CONTRIBUTING.md` and `CLAIMS.md` added.
+- The package definition carries the version from `VERSION`.
+
 ## 0.5.0 - 2026-12-14
 
 First public release.

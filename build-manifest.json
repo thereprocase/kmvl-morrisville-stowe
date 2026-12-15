@@ -1,0 +1,488 @@
+{
+ "version": "0.5.1",
+ "files": {
+  "project/PackageDefinitions/reproscenes-airport-kmvl-morrisville/ContentInfo/thumbnail.jpg": {
+   "bytes": 4642,
+   "sha256": "559362ccc98719b223686cf3a05c85e8e27791723ce17ee4e9e250ec8200e4d3"
+  },
+  "project/PackageSources/CGL/aerial_images/03023300210133000320.png": {
+   "bytes": 1619,
+   "sha256": "429ab690cc9fc31f7ea898e38521a3e9504bc91c897acf06c5daeb1ebed92589",
+   "pixels": [
+    256,
+    256
+   ]
+  },
+  "project/PackageSources/CGL/aerial_images/03023300210133000321.png": {
+   "bytes": 1451,
+   "sha256": "9de4896b0e7be922cff705ca5036e6b06dd649c5c9f302ad2aafc2c7e7ec2228",
+   "pixels": [
+    256,
+    256
+   ]
+  },
+  "project/PackageSources/CGL/aerial_images/03023300210133002101.png": {
+   "bytes": 4729,
+   "sha256": "2c8599fb3ae64f1bfa4cd880b32892f396098a4521d44a72d9fb58744f6ba7ba",
+   "pixels": [
+    256,
+    256
+   ]
+  },
+  "project/PackageSources/CGL/aerial_images/03023300210133002110.png": {
+   "bytes": 4693,
+   "sha256": "f2ecb51b1397f6a75f558382e6d8f05fb87020c45bd49e8096bcaa9810beb040",
+   "pixels": [
+    256,
+    256
+   ]
+  },
+  "project/PackageSources/CGL/aerial_images/03023300210133030220.png": {
+   "bytes": 1275,
+   "sha256": "c5aed4891151a36d48f23f814de8447d27dff4d8d02d80c6bf6a3f76aacb3663",
+   "pixels": [
+    256,
+    256
+   ]
+  },
+  "project/PackageSources/CGL/aerial_images/03023300210133030221.png": {
+   "bytes": 504,
+   "sha256": "0f5ac694f2304d66f6c336869178ac70af39d357f4d5a8ebc661b868124bd6b8",
+   "pixels": [
+    256,
+    256
+   ]
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_AIRFIELD_DRY_ALBEDO.PNG": {
+   "bytes": 1198753,
+   "sha256": "633e15f0bd174fda8e4298f3fdb340d207283aa577db663854683aa8b8bf6288",
+   "pixels": [
+    1024,
+    1024
+   ]
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_AIRFIELD_DRY_ALBEDO.PNG.xml": {
+   "bytes": 133,
+   "sha256": "654a71597ad4e7e8437632701fee191deeff14ad945b8206debacf90812213ea"
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_AIRFIELD_MOWN_ALBEDO.PNG": {
+   "bytes": 1177379,
+   "sha256": "942576ad18ee61feff2c5fa02549b41c932c2b375069d98075745bdf32cf8b91",
+   "pixels": [
+    1024,
+    1024
+   ]
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_AIRFIELD_MOWN_ALBEDO.PNG.xml": {
+   "bytes": 133,
+   "sha256": "654a71597ad4e7e8437632701fee191deeff14ad945b8206debacf90812213ea"
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_AIRFIELD_R2_EARTH_ALBEDO.PNG": {
+   "bytes": 1228736,
+   "sha256": "5904116e084452079da257c6bd09904714523e5d8da78b2a628137d9bf91293f",
+   "pixels": [
+    1024,
+    1024
+   ]
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_AIRFIELD_R2_EARTH_ALBEDO.PNG.xml": {
+   "bytes": 133,
+   "sha256": "654a71597ad4e7e8437632701fee191deeff14ad945b8206debacf90812213ea"
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_AIRFIELD_R2_TOPSOIL_ALBEDO.PNG": {
+   "bytes": 1037876,
+   "sha256": "4ee1b92500dbd3c2666e9810dbbc4cdf5c663534230fb0b956cbb6a52a940405",
+   "pixels": [
+    1024,
+    1024
+   ]
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_AIRFIELD_R2_TOPSOIL_ALBEDO.PNG.xml": {
+   "bytes": 133,
+   "sha256": "654a71597ad4e7e8437632701fee191deeff14ad945b8206debacf90812213ea"
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_AIRFIELD_UNMOWN_ALBEDO.PNG": {
+   "bytes": 978460,
+   "sha256": "3197e77e42dcf870f823601b552c72a9643744d8251a4f8a3f7940b60808afa7",
+   "pixels": [
+    1024,
+    1024
+   ]
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_AIRFIELD_UNMOWN_ALBEDO.PNG.xml": {
+   "bytes": 133,
+   "sha256": "654a71597ad4e7e8437632701fee191deeff14ad945b8206debacf90812213ea"
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_AIRFIELD_VERGE_ALBEDO.PNG": {
+   "bytes": 1222265,
+   "sha256": "6761aa9b40fb5e235941ab8b313b4dd9cc2fbe6d88c1a12190907d4cb79c7bed",
+   "pixels": [
+    1024,
+    1024
+   ]
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_AIRFIELD_VERGE_ALBEDO.PNG.xml": {
+   "bytes": 133,
+   "sha256": "654a71597ad4e7e8437632701fee191deeff14ad945b8206debacf90812213ea"
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_FARM_GRAVEL_ALBEDO.PNG": {
+   "bytes": 9169901,
+   "sha256": "c11bfd33e0685807c805b8b8366f541a7f3625b200c5f0216ebf98b9e9f85671",
+   "pixels": [
+    2048,
+    2048
+   ]
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_FARM_GRAVEL_ALBEDO.PNG.xml": {
+   "bytes": 133,
+   "sha256": "654a71597ad4e7e8437632701fee191deeff14ad945b8206debacf90812213ea"
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_FARM_TURF_ALBEDO.PNG": {
+   "bytes": 8304995,
+   "sha256": "69d76acf55c0d6acb72907603ffb3811617266c5daf16e0fb639ae5742d2c575",
+   "pixels": [
+    2048,
+    2048
+   ]
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_FARM_TURF_ALBEDO.PNG.xml": {
+   "bytes": 133,
+   "sha256": "654a71597ad4e7e8437632701fee191deeff14ad945b8206debacf90812213ea"
+  },
+  "project/PackageSources/MaterialLib/Textures/KMVL_TAXI_ASPHALT_ALBEDO.PNG": {
+   "bytes": 53007,
+   "sha256": "6cec4cef03516a91f543f3997ff52beaf44dea016a3fe2a010830b33090694e5",
+   "pixels": [
+    256,
+    256
+   ]
+  },
+  "project/PackageSources/MaterialLib/kmvl-airfield-dry.material": {
+   "bytes": 1675,
+   "sha256": "436b06d21dcbeee5648eab9ed46afa5660b7a0f039e3457c2b362b091c8454df"
+  },
+  "project/PackageSources/MaterialLib/kmvl-airfield-mown.material": {
+   "bytes": 1677,
+   "sha256": "62796508bfeb01a051af4325a6dff91b3a8a06c70b8342c044c88b9279c037f7"
+  },
+  "project/PackageSources/MaterialLib/kmvl-airfield-r2-earth.material": {
+   "bytes": 1684,
+   "sha256": "866a7b8c513487d19172aef342d56671353cc94f02635f583e3b8e08bfbd0647"
+  },
+  "project/PackageSources/MaterialLib/kmvl-airfield-r2-topsoil.material": {
+   "bytes": 1688,
+   "sha256": "c097af3747d1f7c34dbcc9949853f8204020787d8bb24046ab8433e231eec447"
+  },
+  "project/PackageSources/MaterialLib/kmvl-airfield-unmown.material": {
+   "bytes": 1681,
+   "sha256": "98a2805cb8d9d2eb459b8fd3f0c55006814eef57c0c065ac5cdcc9924c381c4b"
+  },
+  "project/PackageSources/MaterialLib/kmvl-airfield-verge.material": {
+   "bytes": 1679,
+   "sha256": "1a333cc917c1927e5495497f974dfd31de0f26bfcffec58ba53eebaf267a9007"
+  },
+  "project/PackageSources/MaterialLib/kmvl-farm-gravel.material": {
+   "bytes": 1674,
+   "sha256": "9cb0c55a17ff397eca39b0af5814ae0f9eb6e37569de82ec8835361259136db7"
+  },
+  "project/PackageSources/MaterialLib/kmvl-farm-turf.material": {
+   "bytes": 1669,
+   "sha256": "271dc535e1eb43f0b610215745998d5b5e0cefcc98eb5425cf668c330c01a5bb"
+  },
+  "project/PackageSources/ModelLib/kmvl-c-gray/texture/kmvl-c-gray-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  },
+  "project/PackageSources/ModelLib/kmvl-c-large/texture/kmvl-c-large-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  },
+  "project/PackageSources/ModelLib/kmvl-c-small/texture/kmvl-c-small-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  },
+  "project/PackageSources/ModelLib/kmvl-n-ne/texture/kmvl-n-ne-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  },
+  "project/PackageSources/ModelLib/kmvl-n-nw/texture/kmvl-n-nw-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  },
+  "project/PackageSources/ModelLib/kmvl-s-upper/texture/kmvl-s-upper-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  },
+  "project/PackageSources/ModelLib/kmvl-site-decal-r3/kmvl-site-decal-r3.bin": {
+   "bytes": 12624,
+   "sha256": "be7f1c8f83ee8b0bbf1532fcb5fbc7f8efbe2fa0a6ebba3b09e41fd57d08da7f"
+  },
+  "project/PackageSources/ModelLib/kmvl-site-decal-r3/kmvl-site-decal-r3.gltf": {
+   "bytes": 3013,
+   "sha256": "7e62355dd81b601ef8273e06e37747f92ea406cf655df036a4048be27b2f8a5c",
+   "triangles": 520
+  },
+  "project/PackageSources/ModelLib/kmvl-site-decal-r3/kmvl-site-decal-r3.xml": {
+   "bytes": 196,
+   "sha256": "27143056da464a6030d2470cba5cf009c2067a182f1e2502ff8ba2ef86b1664c"
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-gravel-1-r3/kmvl-site-heap-gravel-1-r3.bin": {
+   "bytes": 12864,
+   "sha256": "539498246190f44f1f42bdb7e990dc4674ee87d42b0ba5c9af8d5ed7e46b1832"
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-gravel-1-r3/kmvl-site-heap-gravel-1-r3.gltf": {
+   "bytes": 3564,
+   "sha256": "72f62a63a77d8d2a1dc0ee2e7d84be1d151f7d4bb2b00076cdcf66d58404697f",
+   "triangles": 408
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-gravel-1-r3/kmvl-site-heap-gravel-1-r3.xml": {
+   "bytes": 204,
+   "sha256": "67a08e473c1b3aee3c55882eb6379d49ee9eb062d971531d27f09c5cc255f34b"
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-gravel-2-r3/kmvl-site-heap-gravel-2-r3.bin": {
+   "bytes": 12864,
+   "sha256": "3cc0035732b40f3b6f3b39752594bab5a0ed1ed2c839f4c626f2085491f7a79b"
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-gravel-2-r3/kmvl-site-heap-gravel-2-r3.gltf": {
+   "bytes": 3564,
+   "sha256": "63f54326a880d69ab563370da5165ae3747cf6e05d715523cc568741d9bcadb3",
+   "triangles": 408
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-gravel-2-r3/kmvl-site-heap-gravel-2-r3.xml": {
+   "bytes": 204,
+   "sha256": "9b5bac2a3927e94954c04445e0801b67d956ddb6bfb1ab727ba01a1f96c1c795"
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-gravel-3-r3/kmvl-site-heap-gravel-3-r3.bin": {
+   "bytes": 12864,
+   "sha256": "bbc6688e1fad76a63dce2976a83eff9454c756867dc70d15bdfba22bd477d6bf"
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-gravel-3-r3/kmvl-site-heap-gravel-3-r3.gltf": {
+   "bytes": 3566,
+   "sha256": "59a22611e8ee85ebf8c3fbcfc0ed13693d84f4eac0951395b09940a1f427fcaa",
+   "triangles": 408
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-gravel-3-r3/kmvl-site-heap-gravel-3-r3.xml": {
+   "bytes": 204,
+   "sha256": "3b251b03615ed304a69694b3afe7878a6cc4b6847a7c3b724f661d3993c85a98"
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-soil-1-r3/kmvl-site-heap-soil-1-r3.bin": {
+   "bytes": 12864,
+   "sha256": "70dab3e80e1be3edd9c65ab967961b5b080a15bcedf04972190b8773fc01c2d3"
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-soil-1-r3/kmvl-site-heap-soil-1-r3.gltf": {
+   "bytes": 3556,
+   "sha256": "56eacfba8a98e138e97686e3bb1a78f0e53eabcea737e40d62ef873f18946be3",
+   "triangles": 408
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-soil-1-r3/kmvl-site-heap-soil-1-r3.xml": {
+   "bytes": 202,
+   "sha256": "a9d8b5be0a78f0e524a130a471e358ea951bd14160bf8f6c7b9501ac0ef8e8f6"
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-soil-2-r3/kmvl-site-heap-soil-2-r3.bin": {
+   "bytes": 12864,
+   "sha256": "5a218d0aadd45416e120d8ec0c7ac781e20994526a9e75f12f3b2a87fd0ce89e"
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-soil-2-r3/kmvl-site-heap-soil-2-r3.gltf": {
+   "bytes": 3556,
+   "sha256": "b08ad2894dcee29cdd34bd1461a0ca17fe2e97c06c7a63dc3cc6d2aa470dad40",
+   "triangles": 408
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-soil-2-r3/kmvl-site-heap-soil-2-r3.xml": {
+   "bytes": 202,
+   "sha256": "509413602276239e85361f38bce9169d93a1c8ba7e0d3f4bf3b3793b2a6b2329"
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-soil-3-r3/kmvl-site-heap-soil-3-r3.bin": {
+   "bytes": 12864,
+   "sha256": "868322af8c0bc716dafd9ca50593c2395da7fc4b6406807c6b5e0804e6de7754"
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-soil-3-r3/kmvl-site-heap-soil-3-r3.gltf": {
+   "bytes": 3559,
+   "sha256": "d8d1a7bbcbae7f5377e5467eff82361d3fdbf58ee3a38c4fbc2c649f04b3e4ac",
+   "triangles": 408
+  },
+  "project/PackageSources/ModelLib/kmvl-site-heap-soil-3-r3/kmvl-site-heap-soil-3-r3.xml": {
+   "bytes": 202,
+   "sha256": "13a4d5fdafc5db5e16c2fc8bd5b153c6d78d73f828d3a08b964e41409206fbc6"
+  },
+  "project/PackageSources/ModelLib/kmvl-term/texture/kmvl-term-Gray-asphalt-shingles-albedo.png": {
+   "bytes": 67066,
+   "sha256": "57abb145f9b9e624afdbf7a6eaf7b7b62697255eb554b1fb4c6637162868ca1d",
+   "pixels": [
+    256,
+    256
+   ]
+  },
+  "project/PackageSources/ModelLib/kmvl-term/texture/kmvl-term-Pale-yellow-clapboard-albedo.png": {
+   "bytes": 52386,
+   "sha256": "6276f2b1658200ad2b0d43008119635ab2cc2d1cdee5a3a18985a530855a92ba",
+   "pixels": [
+    256,
+    256
+   ]
+  },
+  "project/PackageSources/ModelLib/kmvl-wr-low/texture/kmvl-wr-low-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-c-gray-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-c-large-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-c-small-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-n-ne-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-n-nw-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-s-upper-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-site-decal-r3.png": {
+   "bytes": 7796540,
+   "sha256": "3cd0d868ce47d5fc9eec0ef8c006f6ed2eee21b080a36ad3e463af44c8b1a60a",
+   "pixels": [
+    2048,
+    4096
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-site-decal-r3.png.xml": {
+   "bytes": 133,
+   "sha256": "654a71597ad4e7e8437632701fee191deeff14ad945b8206debacf90812213ea"
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-site-grain-detail-r3.png": {
+   "bytes": 825840,
+   "sha256": "1c42c9b8f78c08722d2e0368180226e0290d831b7a97386a5eb0af0a8eaf0d9f",
+   "pixels": [
+    1024,
+    1024
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-site-grain-detail-r3.png.xml": {
+   "bytes": 91,
+   "sha256": "c294dc652dd61ebfaa5f729f8f70d45255f708f6d3343d65f9f7f7d9e4cb9d3b"
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-site-gravel-r3.png": {
+   "bytes": 336568,
+   "sha256": "a9b8782a86d95e317672af773c61bc07462151fbeeb2d30cbedcd58b9665ddaa",
+   "pixels": [
+    512,
+    512
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-site-gravel-r3.png.xml": {
+   "bytes": 133,
+   "sha256": "654a71597ad4e7e8437632701fee191deeff14ad945b8206debacf90812213ea"
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-site-heap-grain-detail-r3.png": {
+   "bytes": 354204,
+   "sha256": "2e6e84524314f75a0455936a3b8a311232b462c563e8ee75013bd0c6402def77",
+   "pixels": [
+    512,
+    512
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-site-heap-grain-detail-r3.png.xml": {
+   "bytes": 91,
+   "sha256": "c294dc652dd61ebfaa5f729f8f70d45255f708f6d3343d65f9f7f7d9e4cb9d3b"
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-site-soil-r3.png": {
+   "bytes": 329005,
+   "sha256": "e9a560a5ad592711791923f4307462de9b3b44ce6618e82b5c64f79a95836641",
+   "pixels": [
+    512,
+    512
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-site-soil-r3.png.xml": {
+   "bytes": 133,
+   "sha256": "654a71597ad4e7e8437632701fee191deeff14ad945b8206debacf90812213ea"
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-term-Gray-asphalt-shingles-albedo.png": {
+   "bytes": 67066,
+   "sha256": "57abb145f9b9e624afdbf7a6eaf7b7b62697255eb554b1fb4c6637162868ca1d",
+   "pixels": [
+    256,
+    256
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-term-Pale-yellow-clapboard-albedo.png": {
+   "bytes": 52386,
+   "sha256": "6276f2b1658200ad2b0d43008119635ab2cc2d1cdee5a3a18985a530855a92ba",
+   "pixels": [
+    256,
+    256
+   ]
+  },
+  "project/PackageSources/ModelLib/texture/kmvl-wr-low-siding-normal.png": {
+   "bytes": 511,
+   "sha256": "329ee7f5d6c3b943a49228215a1d8e106983f70cc0aa67dd1721371d2e7278d1",
+   "pixels": [
+    128,
+    128
+   ]
+  }
+ }
+}
