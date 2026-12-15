@@ -1,0 +1,11 @@
+# Text files are LF on every platform, so that the generators (which write LF) leave a clean tree.
+*.xml text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.cfg text eol=lf
+*.material text eol=lf
+VERSION text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
