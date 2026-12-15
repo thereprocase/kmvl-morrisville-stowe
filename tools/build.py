@@ -31,6 +31,13 @@ REV = "r3"
 STEPS = [["make_base_textures.py"], ["make_aerial_patches.py"], ["make_surfaces.py", "--textures"],
          ["make_site.py", "--rev", REV], ["make_site_mounds.py", "--rev", REV], ["make_site_terraform.py"]]
 
+sys.path.insert(0, str(ROOT / "tools"))
+from make_manifest import generated_paths          # noqa: E402
+
+# Folders that hold only generated files do not exist in a fresh clone; the generators expect them.
+for name in generated_paths():
+    (ROOT / name).parent.mkdir(parents=True, exist_ok=True)
+
 for step in STEPS + [["make_manifest.py"], ["check.py"]]:
     command = [sys.executable, "-X", "utf8", str(ROOT / "tools" / step[0]), *step[1:]]
     print(">", " ".join(["python", "tools/" + step[0], *step[1:]]), flush=True)
