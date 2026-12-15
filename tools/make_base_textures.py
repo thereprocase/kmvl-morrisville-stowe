@@ -98,7 +98,8 @@ def thumbnail():
     for dx in (-17, -11, -5, 3, 9, 15):
         d.rectangle([182 + dx, 206, 184 + dx, 218], fill=(226, 226, 220))          # threshold bars
     d.polygon([(206, 150), (250, 150), (250, 196), (212, 196)], fill=(70, 72, 75)) # apron
-    folder = next((project / "PackageDefinitions").glob("*/ContentInfo"))
+    folder = project / "PackageDefinitions" / "reproscenes-airport-kmvl-morrisville" / "ContentInfo"
+    folder.mkdir(parents=True, exist_ok=True)
     card.save(folder / "thumbnail.jpg", quality=90)
 
 
