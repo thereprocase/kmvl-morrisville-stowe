@@ -35,13 +35,20 @@ and terrain are XML. Each building is its own model folder.
 - Versions follow semantic versioning (`VERSION`, `CHANGELOG.md`); contributions are accepted under
   CC BY-NC-SA 4.0.
 
-![In the simulator 1](docs/in-sim-1.jpg)
+## Screenshots
+
+![Short final for Runway 19](docs/in-sim-1.jpg)
+
+Short final for Runway 19
 
 | | |
 |---|---|
-| ![In the simulator 2](docs/in-sim-2.jpg) | ![In the simulator 3](docs/in-sim-3.jpg) |
-
-![In the simulator 4](docs/in-sim-4.jpg)
+| ![The airport from the southeast](docs/in-sim-2.jpg)<br>The airport from the southeast | ![Parked on the main apron](docs/in-sim-3.jpg)<br>Parked on the main apron |
+| ![Solar farm along VT-100](docs/in-sim-4.jpg)<br>Solar farm along VT-100 | ![Runway 19 markings at sunset](docs/in-sim-5.jpg)<br>Runway 19 markings at sunset |
+| ![Vehicle lot and terminal](docs/in-sim-6.jpg)<br>Vehicle lot and terminal | ![Taxiway A and the grass islands](docs/in-sim-7.jpg)<br>Taxiway A and the grass islands |
+| ![Fuel island](docs/in-sim-8.jpg)<br>Fuel island | ![Wrapped bales and the farm](docs/in-sim-9.jpg)<br>Wrapped bales and the farm |
+| ![Roadside shops on VT-100](docs/in-sim-10.jpg)<br>Roadside shops on VT-100 | ![The MVL letters beside the runway](docs/in-sim-11.jpg)<br>The MVL letters beside the runway |
+| ![The apron in December](docs/in-sim-12.jpg)<br>The apron in December | |
 
 ## What is modelled
 
