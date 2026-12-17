@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <!-- u1 printed crowns B1 to B5. Species, height and fixed foliage colours inferred. -->
+  <SceneryObject displayName="South hangar shrub B1" instanceId="{A5D5D866-59D8-538F-B8A7-F38F8038929E}" lat="44.5357970000" lon="-72.6160680000" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{E3830654-9550-5D9E-9BC3-2ADC6E01CA74}" scale="3.5" />
+  </SceneryObject>
+  <SceneryObject displayName="South hangar shrub B2" instanceId="{4D36D7B7-635B-5F9A-8ECB-F380AC2C0C71}" lat="44.5357300000" lon="-72.6160630000" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="270.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{1976E585-C076-5397-99F1-53E39DAF2D23}" scale="1.8" />
+  </SceneryObject>
+  <SceneryObject displayName="South hangar shrub B3" instanceId="{303AAF5F-51BF-5FFC-A6F0-991F2E242CA0}" lat="44.5357090000" lon="-72.6160590000" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="0.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{1976E585-C076-5397-99F1-53E39DAF2D23}" scale="1.8" />
+  </SceneryObject>
+  <SceneryObject displayName="South hangar shrub B4" instanceId="{6A7437EF-84C4-5BE5-B988-990DC6726268}" lat="44.5356840000" lon="-72.6160440000" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="90.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{1976E585-C076-5397-99F1-53E39DAF2D23}" scale="1.2" />
+  </SceneryObject>
+  <SceneryObject displayName="South hangar shrub B5" instanceId="{D74DA896-F8C4-5800-9575-4530D53ECAC0}" lat="44.5356580000" lon="-72.6160480000" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{1976E585-C076-5397-99F1-53E39DAF2D23}" scale="1.2" />
+  </SceneryObject>
+</FSData>

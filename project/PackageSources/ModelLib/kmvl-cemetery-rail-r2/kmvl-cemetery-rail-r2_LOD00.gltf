@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "reproscenes original geometry"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Cemetery two-rail return",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          },
+          "indices": 2,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Weathered white paint",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7,
+          0.705,
+          0.68,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.86
+      }
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kmvl-cemetery-rail-r2_LOD00.bin",
+      "byteLength": 123768
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 55008,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 55008,
+      "byteLength": 55008,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 110016,
+      "byteLength": 13752,
+      "target": 34963
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 4584,
+      "type": "VEC3",
+      "min": [
+        -46.805580139160156,
+        -1.2193233966827393,
+        -78.68495178222656
+      ],
+      "max": [
+        42.12173080444336,
+        1.2207849025726318,
+        -0.3048155605792999
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 4584,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5123,
+      "count": 6876,
+      "type": "SCALAR"
+    }
+  ]
+}

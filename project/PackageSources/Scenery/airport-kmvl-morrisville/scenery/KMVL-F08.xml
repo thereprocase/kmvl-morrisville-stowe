@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <SceneryObject displayName="F08 observed pair 01" instanceId="{41187200-1B90-5C49-8FE4-32408663DD78}" lat="44.517275603" lon="-72.623754181" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{6FEEA68A-B514-5E6B-8AA6-D4DF28CBC9EC}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 02" instanceId="{A02C683C-FCAD-5E1A-9D97-A6B8A8F2CA4C}" lat="44.517131727" lon="-72.623589186" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{55D8C3D4-11C7-5FF7-9C29-28EC06CC1EF7}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 03" instanceId="{804861BC-006A-5D1C-90F7-1A36132AA942}" lat="44.516987991" lon="-72.623440566" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{E21D9590-F5F3-537D-A08B-F291FE71578D}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 04" instanceId="{FDDC3718-9ABC-5F45-9920-8AE42107099F}" lat="44.516844397" lon="-72.623340709" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{5A0FE5DC-11D1-54B4-9E2F-EAE0C47F66CE}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 05" instanceId="{9598757A-C776-5C84-993F-66479EB72BA9}" lat="44.516700942" lon="-72.623310959" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{9EB09CE0-719F-57D4-AC0C-581833A6BF4E}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 06" instanceId="{9EC8A2B2-22D7-5C29-8C7A-72B7D7AED802}" lat="44.516557628" lon="-72.623308583" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{634A9E1F-DF6A-5934-BBDA-8D935C58CD27}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 07" instanceId="{435E7777-9E5F-5203-B23A-E48DC729FD3F}" lat="44.516414455" lon="-72.623238704" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{8D6819A3-BE49-5687-8A33-27DD3D0C6B9E}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 08" instanceId="{BBD32B28-FF8A-504B-92BE-C3099DED1C34}" lat="44.516271421" lon="-72.623095786" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{78305B48-B64B-5EB1-B6C6-0614665A51CB}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 09" instanceId="{7E06E578-27B5-57FA-A782-4B0BB62010AC}" lat="44.516128526" lon="-72.622888516" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{3E995AEE-E1CB-5905-A43E-98B02345B932}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 10" instanceId="{890096EE-6841-57CD-8269-BA11C36F3F88}" lat="44.515985772" lon="-72.622713773" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{9AB35E7B-1BE7-5B78-999B-F2CB52EE76FC}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 11" instanceId="{248E3C32-D64E-5D9E-9AFB-CECF211A3833}" lat="44.516110462" lon="-72.624437893" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{15D1FCA6-C347-5CC7-89E6-87AC0A5646E5}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 12" instanceId="{D68B2863-DC50-50D5-A84C-EE0BFD7DD875}" lat="44.515967648" lon="-72.624243597" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{A322D0FC-9789-5C97-8867-39BCE5548313}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 13" instanceId="{1FEBA830-F364-5066-A030-E75BE3459A41}" lat="44.515824973" lon="-72.624057565" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{EFFB40EA-0E6E-5A29-AFB0-E7018D737C32}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 14" instanceId="{4A578B3E-2980-50E7-B74F-E00BCE21003C}" lat="44.515682438" lon="-72.623882476" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{A33D6171-DBA7-54A0-8CD3-444C81377114}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 15" instanceId="{311FCB47-AA4F-520B-BD9C-CD4AF2A65C44}" lat="44.515540041" lon="-72.623427985" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{65D6D15A-E4E3-54C5-AF24-7D3AC8E56EA7}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 observed pair 16" instanceId="{3F5C08B3-0598-55DC-9695-E4EC9F41633E}" lat="44.515397784" lon="-72.623164499" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{54DB1DB4-D682-5EEE-9BEF-18A437374DBA}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 inferred perimeter 1" instanceId="{C25F2BEB-8E42-5989-8E2C-AC889EABE9A8}" lat="44.516991406" lon="-72.624381704" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{096CCE42-A47E-5055-8109-52CFAB538A70}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 inferred perimeter 2" instanceId="{849B2169-9E61-5895-8D3E-7C5385DAAA1A}" lat="44.517162046" lon="-72.622955304" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{BB639748-D33E-5404-BEE0-43CF22B595D4}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 inferred perimeter 3" instanceId="{6692E41A-4CEB-59B2-B0ED-49E3625C5C23}" lat="44.516190344" lon="-72.622081132" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{48389D40-AA6D-50AB-AC81-F334B9F5F61C}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 inferred perimeter 4" instanceId="{810A8D49-257C-5150-B3AF-A9D0F9B2ACFC}" lat="44.515382415" lon="-72.623158598" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{B0214421-7285-53EC-8856-70F357D1E56A}" scale="1.0000000" />
+  </SceneryObject>
+  <SceneryObject displayName="F08 inferred perimeter 5" instanceId="{C6E8B2ED-D0E6-5A4A-8222-F84A152BC1F4}" lat="44.515742467" lon="-72.624744440" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.00000" imageComplexity="NORMAL">
+    <LibraryObject name="{FBABA17A-9BCE-5D3E-BFF2-E9473083F233}" scale="1.0000000" />
+  </SceneryObject>
+</FSData>

@@ -1,0 +1,211 @@
+{
+  "asset": {
+    "version": "2.0"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "kmvl-beacon-mast-r2_LOD00"
+    },
+    {
+      "name": "KMVL rotating white",
+      "translation": [
+        0.0,
+        15.65,
+        0.0
+      ],
+      "rotation": [
+        0.5,
+        -0.5,
+        0.5,
+        -0.5
+      ],
+      "extensions": {
+        "ASOBO_street_light": {
+          "color": [
+            1.0,
+            0.98,
+            0.93
+          ],
+          "intensity": 40000.0,
+          "day_night_cycle": true,
+          "cone_angle": 30.0,
+          "has_symmetry": false,
+          "rotation_speed": 12.0,
+          "rotation_phase": 0.0,
+          "random_phase": false,
+          "flash_frequency": 0.0,
+          "flash_duration": 0.2,
+          "flash_phase": 0.0,
+          "flare_enabled": true,
+          "flare_only": false
+        }
+      }
+    },
+    {
+      "name": "KMVL rotating green",
+      "translation": [
+        0.0,
+        15.65,
+        0.0
+      ],
+      "rotation": [
+        0.5,
+        -0.5,
+        -0.5,
+        0.5
+      ],
+      "extensions": {
+        "ASOBO_street_light": {
+          "color": [
+            0.04,
+            1.0,
+            0.16
+          ],
+          "intensity": 40000.0,
+          "day_night_cycle": true,
+          "cone_angle": 30.0,
+          "has_symmetry": false,
+          "rotation_speed": 12.0,
+          "rotation_phase": 0.0,
+          "random_phase": false,
+          "flash_frequency": 0.0,
+          "flash_duration": 0.2,
+          "flash_phase": 0.0,
+          "flare_enabled": true,
+          "flare_only": false
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "COLOR_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "kmvl-beacon-mast-r2",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.88
+      }
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kmvl-beacon-mast-r2_LOD00.bin",
+      "byteLength": 705096
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 201456
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 201456,
+      "byteLength": 201456
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 402912,
+      "byteLength": 268608
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 671520,
+      "byteLength": 33576
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 16788,
+      "type": "VEC3",
+      "min": [
+        -1.5800000429153442,
+        -0.27000001072883606,
+        -1.5800000429153442
+      ],
+      "max": [
+        1.5800000429153442,
+        15.34000015258789,
+        1.5800000429153442
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 16788,
+      "type": "VEC3",
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 16788,
+      "type": "VEC4",
+      "min": [
+        0.016067700890886875,
+        0.020951131914781092,
+        0.009696328701658229,
+        1.0
+      ],
+      "max": [
+        0.8122414898984895,
+        0.8122414898984895,
+        0.7518950805830509,
+        1.0
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 16788,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        16787
+      ]
+    }
+  ],
+  "extensionsUsed": [
+    "ASOBO_street_light"
+  ]
+}

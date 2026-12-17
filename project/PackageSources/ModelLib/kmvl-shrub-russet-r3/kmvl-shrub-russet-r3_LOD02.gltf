@@ -1,0 +1,163 @@
+{
+  "asset": {
+    "version": "2.0"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "kmvl-shrub-russet-r3_LOD02"
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "COLOR_0": 2,
+            "TEXCOORD_0": 4
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "kmvl-shrub-russet-r3",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.94,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.39
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kmvl-shrub-russet-r3_LOD02.bin",
+      "byteLength": 34800
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 8352
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8352,
+      "byteLength": 8352
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16704,
+      "byteLength": 11136
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 27840,
+      "byteLength": 1392
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29232,
+      "byteLength": 5568
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 696,
+      "type": "VEC3",
+      "min": [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        0.800000011920929,
+        0.5
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 696,
+      "type": "VEC3",
+      "min": [
+        -0.9819200038909912,
+        -0.9829914569854736,
+        -0.9999355673789978
+      ],
+      "max": [
+        0.9953128099441528,
+        0.9868628978729248,
+        0.9920406341552734
+      ]
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 696,
+      "type": "VEC4",
+      "min": [
+        0.09321841025168769,
+        0.05286392697955271,
+        0.033146504056098036,
+        1.0
+      ],
+      "max": [
+        0.27806016526257493,
+        0.15768722329285795,
+        0.09887234046182804,
+        1.0
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 696,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        695
+      ]
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 696,
+      "type": "VEC2"
+    }
+  ],
+  "images": [
+    {
+      "uri": "kmvl-sprays-r3.png"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0
+    }
+  ]
+}

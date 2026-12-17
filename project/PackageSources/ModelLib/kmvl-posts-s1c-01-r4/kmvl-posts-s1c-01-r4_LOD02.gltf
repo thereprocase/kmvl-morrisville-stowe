@@ -1,0 +1,136 @@
+{
+  "asset": {
+    "version": "2.0"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "kmvl-posts-s1c-01-r4_LOD02"
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "COLOR_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "kmvl-posts-s1c-01-r4",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.88
+      }
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kmvl-posts-s1c-01-r4_LOD02.bin",
+      "byteLength": 5292
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 1512
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1512,
+      "byteLength": 1512
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3024,
+      "byteLength": 2016
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5040,
+      "byteLength": 252
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 126,
+      "type": "VEC3",
+      "min": [
+        -0.9506200551986694,
+        -0.11999999731779099,
+        -7.936089992523193
+      ],
+      "max": [
+        0.9836200475692749,
+        1.8846598863601685,
+        7.951678276062012
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 126,
+      "type": "VEC3",
+      "min": [
+        -1.0,
+        -0.0,
+        -0.8660275936126709
+      ],
+      "max": [
+        0.5000030398368835,
+        -0.0,
+        0.8660276532173157
+      ]
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 126,
+      "type": "VEC4",
+      "min": [
+        0.3297290329675149,
+        0.36360389792055325,
+        0.37361502464620194,
+        1.0
+      ],
+      "max": [
+        0.3297290329675149,
+        0.36360389792055325,
+        0.37361502464620194,
+        1.0
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 126,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        125
+      ]
+    }
+  ]
+}

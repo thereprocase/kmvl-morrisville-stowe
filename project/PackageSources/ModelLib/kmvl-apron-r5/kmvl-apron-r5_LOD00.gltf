@@ -1,0 +1,1187 @@
+{
+  "asset": {
+    "extensions": {
+      "ASOBO_normal_map_convention": {
+        "tangent_space_convention": "DirectX"
+      }
+    },
+    "generator": "Khronos glTF Blender I/O v4.5.51 and Asobo Studio MSFS2024 Blender I/O v8.4.1 with Blender v4.5.10",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "ASOBO_material_detail_map",
+    "ASOBO_material_emissive",
+    "ASOBO_material_flip_back_face",
+    "ASOBO_normal_map_convention",
+    "ASOBO_unique_id"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "extensions": {
+        "ASOBO_unique_id": {
+          "id": "kmvl-apron-r5-South lean-to walls.001"
+        }
+      },
+      "mesh": 0,
+      "name": "South lean-to walls.001"
+    },
+    {
+      "extensions": {
+        "ASOBO_unique_id": {
+          "id": "kmvl-apron-r5-North roof.001"
+        }
+      },
+      "mesh": 1,
+      "name": "North roof.001"
+    },
+    {
+      "extensions": {
+        "ASOBO_unique_id": {
+          "id": "kmvl-apron-r5-Bifold jamb.002"
+        }
+      },
+      "mesh": 2,
+      "name": "Bifold jamb.002",
+      "scale": [
+        0.08500000089406967,
+        4.96999979019165,
+        0.2199999988079071
+      ],
+      "translation": [
+        -7.199999809265137,
+        2.609999895095825,
+        -9.289999961853027
+      ]
+    },
+    {
+      "extensions": {
+        "ASOBO_unique_id": {
+          "id": "kmvl-apron-r5-Annex entry casing.001"
+        }
+      },
+      "mesh": 3,
+      "name": "Annex entry casing.001",
+      "scale": [
+        1.2699999809265137,
+        2.140000104904175,
+        0.11999999731779099
+      ],
+      "translation": [
+        8.300000190734863,
+        1.1299999952316284,
+        -9.270000457763672
+      ]
+    },
+    {
+      "extensions": {
+        "ASOBO_unique_id": {
+          "id": "kmvl-apron-r5-Annex entry leaf.001"
+        }
+      },
+      "mesh": 4,
+      "name": "Annex entry leaf.001",
+      "scale": [
+        1.100000023841858,
+        2.0299999713897705,
+        0.05999999865889549
+      ],
+      "translation": [
+        8.300000190734863,
+        1.1299999952316284,
+        -9.34000015258789
+      ]
+    },
+    {
+      "extensions": {
+        "ASOBO_unique_id": {
+          "id": "kmvl-apron-r5-Annex door glazing.001"
+        }
+      },
+      "mesh": 5,
+      "name": "Annex door glazing.001",
+      "scale": [
+        0.5799999833106995,
+        0.7200000286102295,
+        0.03400000184774399
+      ],
+      "translation": [
+        8.300000190734863,
+        1.6699999570846558,
+        -9.390000343322754
+      ]
+    },
+    {
+      "extensions": {
+        "ASOBO_unique_id": {
+          "id": "kmvl-apron-r5-Annex window casing.001"
+        }
+      },
+      "mesh": 6,
+      "name": "Annex window casing.001",
+      "scale": [
+        2.430000066757202,
+        1.25,
+        0.10999999940395355
+      ],
+      "translation": [
+        10.710000038146973,
+        1.590000033378601,
+        -9.260000228881836
+      ]
+    },
+    {
+      "extensions": {
+        "ASOBO_unique_id": {
+          "id": "kmvl-apron-r5-Open bifold leaf.002"
+        }
+      },
+      "mesh": 7,
+      "name": "Open bifold leaf.002",
+      "rotation": [
+        -0.12186934798955917,
+        0,
+        0,
+        0.9925462603569031
+      ],
+      "scale": [
+        14.09000015258789,
+        0.11000001430511475,
+        1.1200000047683716
+      ],
+      "translation": [
+        -0.125,
+        4.880000114440918,
+        -9.920000076293945
+      ]
+    },
+    {
+      "extensions": {
+        "ASOBO_unique_id": {
+          "id": "kmvl-apron-r5-Linear fixture housing.002"
+        }
+      },
+      "mesh": 8,
+      "name": "Linear fixture housing.002",
+      "scale": [
+        2.4000000953674316,
+        0.08500000089406967,
+        0.10999999940395355
+      ],
+      "translation": [
+        0,
+        4.429999828338623,
+        4.800000190734863
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {
+        "ASOBO_material_flip_back_face": {
+          "enabled": true
+        },
+        "ASOBO_material_detail_map": {
+          "UVScale": 0.293,
+          "detailColorTexture": {
+            "index": 3
+          }
+        }
+      },
+      "extras": {},
+      "name": "kmvl-apron-r5-wall",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3212324590648838,
+          0.3020621705727281,
+          0.21973362238276783,
+          1
+        ],
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        },
+        "metallicFactor": 1,
+        "roughnessFactor": 1
+      },
+      "occlusionTexture": {
+        "index": 1
+      },
+      "normalTexture": {
+        "index": 2
+      }
+    },
+    {
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {
+        "ASOBO_material_flip_back_face": {
+          "enabled": true
+        },
+        "ASOBO_material_detail_map": {
+          "UVScale": 0.173,
+          "detailColorTexture": {
+            "index": 7
+          }
+        }
+      },
+      "extras": {},
+      "name": "kmvl-apron-r5-roof",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.773920100623421,
+          0.822572966954828,
+          0.8531098122477555,
+          1
+        ],
+        "baseColorTexture": {
+          "index": 4
+        },
+        "metallicRoughnessTexture": {
+          "index": 5
+        },
+        "metallicFactor": 1,
+        "roughnessFactor": 1
+      },
+      "occlusionTexture": {
+        "index": 5
+      },
+      "normalTexture": {
+        "index": 6
+      }
+    },
+    {
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {
+        "ASOBO_material_flip_back_face": {
+          "enabled": true
+        }
+      },
+      "extras": {},
+      "name": "Dark door frame and rails",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.07000000029802322,
+          0.07100000232458115,
+          0.05700000002980232,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.6399999856948853
+      }
+    },
+    {
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {
+        "ASOBO_material_flip_back_face": {
+          "enabled": true
+        }
+      },
+      "extras": {},
+      "name": "Galvanized edge sections",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.33000001311302185,
+          0.3479999899864197,
+          0.3199999928474426,
+          1
+        ],
+        "metallicFactor": 0.23999999463558197,
+        "roughnessFactor": 0.6200000047683716
+      }
+    },
+    {
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {
+        "ASOBO_material_flip_back_face": {
+          "enabled": true
+        }
+      },
+      "extras": {},
+      "name": "Faded gray-blue entry door",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.28999999165534973,
+          0.38999998569488525,
+          0.41999998688697815,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5799999833106995
+      }
+    },
+    {
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {
+        "ASOBO_material_flip_back_face": {
+          "enabled": true
+        }
+      },
+      "extras": {},
+      "name": "Dark window glass",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.06700000166893005,
+          0.09000000357627869,
+          0.09399999678134918,
+          1
+        ],
+        "metallicFactor": 0.23000000417232513,
+        "roughnessFactor": 0.25
+      }
+    },
+    {
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {
+        "ASOBO_material_flip_back_face": {
+          "enabled": true
+        }
+      },
+      "extras": {},
+      "name": "Annex window casing",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.550000011920929,
+          0.5899999737739563,
+          0.5899999737739563,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5199999809265137
+      }
+    },
+    {
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extras": {},
+      "name": "Painted structural steel",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2199999988079071,
+          0.23000000417232513,
+          0.23999999463558197,
+          1
+        ],
+        "metallicFactor": 0.3499999940395355,
+        "roughnessFactor": 0.6000000238418579
+      }
+    },
+    {
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "emissiveFactor": [
+        699.999988079071,
+        649.9999761581421,
+        479.99998927116394
+      ],
+      "extensions": {
+        "ASOBO_material_emissive": {
+          "emissiveDayMultiplier": 0.125
+        }
+      },
+      "extras": {},
+      "name": "Apron hangar fixture lens",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.800000011920929,
+          0.7699999809265137,
+          0.6600000262260437,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "South lean-to walls.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "indices": 0,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "North roof.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "indices": 4,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "Cube.088",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "indices": 8,
+          "material": 2
+        }
+      ]
+    },
+    {
+      "name": "Cube.091",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "indices": 12,
+          "material": 3
+        }
+      ]
+    },
+    {
+      "name": "Cube.096",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "indices": 16,
+          "material": 4
+        }
+      ]
+    },
+    {
+      "name": "Cube.097",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "indices": 20,
+          "material": 5
+        }
+      ]
+    },
+    {
+      "name": "Cube.101",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "indices": 24,
+          "material": 6
+        }
+      ]
+    },
+    {
+      "name": "Cube.103",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31
+          },
+          "indices": 28,
+          "material": 7
+        }
+      ]
+    },
+    {
+      "name": "Cube.143",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34,
+            "TEXCOORD_0": 35
+          },
+          "indices": 32,
+          "material": 8
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    },
+    {
+      "source": 3,
+      "sampler": 0
+    },
+    {
+      "source": 4,
+      "sampler": 0
+    },
+    {
+      "source": 5,
+      "sampler": 0
+    },
+    {
+      "source": 6,
+      "sampler": 0
+    },
+    {
+      "source": 7,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "kmvl-shared-steel-wall.png"
+    },
+    {
+      "uri": "south-hangar-r2-wall-orm.png"
+    },
+    {
+      "uri": "south-hangar-r2-wall-normal.png"
+    },
+    {
+      "uri": "south-hangar-r2-mottle.png"
+    },
+    {
+      "uri": "kmvl-shared-steel-roof.png"
+    },
+    {
+      "uri": "south-hangar-r2-roof-orm.png"
+    },
+    {
+      "uri": "south-hangar-r2-roof-normal.png"
+    },
+    {
+      "uri": "kmvl-shared-steel-roof-mottle.png"
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5123,
+      "count": 10488,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 7842,
+      "max": [
+        13.079000473022461,
+        7.46999979019165,
+        12.62600040435791
+      ],
+      "min": [
+        -7.578999996185303,
+        0.0,
+        -9.270000457763672
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 7842,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 7842
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 3996,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 2982,
+      "max": [
+        13.199999809265137,
+        7.610000133514404,
+        12.75
+      ],
+      "min": [
+        -7.730000019073486,
+        2.569999933242798,
+        -9.385000228881836
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 2982,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 7,
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 2982
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5123,
+      "count": 108,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5126,
+      "count": 72,
+      "max": [
+        166.9705810546875,
+        0.5070422887802124,
+        0.5
+      ],
+      "min": [
+        -0.5,
+        -0.5251508951187134,
+        -0.5909104347229004
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5126,
+      "count": 72,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5126,
+      "count": 72,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 12,
+      "componentType": 5123,
+      "count": 180,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 13,
+      "componentType": 5126,
+      "count": 120,
+      "max": [
+        3.779527187347412,
+        3.299065113067627,
+        155.41668701171875
+      ],
+      "min": [
+        -12.519686698913574,
+        -0.5280373692512512,
+        -1.2708282470703125
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 14,
+      "componentType": 5126,
+      "count": 120,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 15,
+      "componentType": 5126,
+      "count": 120,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 16,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 17,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "min": [
+        -0.5,
+        -0.5566502809524536,
+        -0.5
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 18,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 19,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 20,
+      "componentType": 5123,
+      "count": 144,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 21,
+      "componentType": 5126,
+      "count": 96,
+      "max": [
+        5.965515613555908,
+        0.6319442987442017,
+        2.2500035762786865
+      ],
+      "min": [
+        -0.5,
+        -0.826388955116272,
+        -0.5
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 22,
+      "componentType": 5126,
+      "count": 96,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 23,
+      "componentType": 5126,
+      "count": 96,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 24,
+      "componentType": 5123,
+      "count": 72,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 25,
+      "componentType": 5126,
+      "count": 48,
+      "max": [
+        0.5102880597114563,
+        0.5,
+        0.5000061988830566
+      ],
+      "min": [
+        -0.5102880597114563,
+        -0.5183999538421631,
+        -1.5909028053283691
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 26,
+      "componentType": 5126,
+      "count": 48,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 27,
+      "componentType": 5126,
+      "count": 48,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 28,
+      "componentType": 5123,
+      "count": 3000,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 29,
+      "componentType": 5126,
+      "count": 1680,
+      "max": [
+        0.5,
+        9.645942687988281,
+        14.720059394836426
+      ],
+      "min": [
+        -0.5,
+        -79.43309020996094,
+        -1.3590147495269775
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 30,
+      "componentType": 5126,
+      "count": 1680,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 31,
+      "componentType": 5126,
+      "count": 1680,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 32,
+      "componentType": 5123,
+      "count": 72,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 33,
+      "componentType": 5126,
+      "count": 48,
+      "max": [
+        0.5000000596046448,
+        0.5000038743019104,
+        0.5
+      ],
+      "min": [
+        -0.5000000596046448,
+        -0.5,
+        -65.95455169677734
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 34,
+      "componentType": 5126,
+      "count": 48,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 35,
+      "componentType": 5126,
+      "count": 48,
+      "type": "VEC2"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 20976,
+      "byteOffset": 0,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 94104,
+      "byteOffset": 20976,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 94104,
+      "byteOffset": 115080,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 209184,
+      "byteLength": 62736,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 7992,
+      "byteOffset": 271920,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 35784,
+      "byteOffset": 279912,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 35784,
+      "byteOffset": 315696,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 351480,
+      "byteLength": 23856,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 216,
+      "byteOffset": 375336,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 864,
+      "byteOffset": 375552,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 864,
+      "byteOffset": 376416,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 576,
+      "byteOffset": 377280,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 360,
+      "byteOffset": 377856,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1440,
+      "byteOffset": 378216,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1440,
+      "byteOffset": 379656,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 960,
+      "byteOffset": 381096,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 72,
+      "byteOffset": 382056,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 288,
+      "byteOffset": 382128,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 288,
+      "byteOffset": 382416,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 192,
+      "byteOffset": 382704,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 288,
+      "byteOffset": 382896,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1152,
+      "byteOffset": 383184,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1152,
+      "byteOffset": 384336,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 768,
+      "byteOffset": 385488,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 144,
+      "byteOffset": 386256,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 576,
+      "byteOffset": 386400,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 576,
+      "byteOffset": 386976,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 384,
+      "byteOffset": 387552,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 6000,
+      "byteOffset": 387936,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 20160,
+      "byteOffset": 393936,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 20160,
+      "byteOffset": 414096,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 13440,
+      "byteOffset": 434256,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 144,
+      "byteOffset": 447696,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 576,
+      "byteOffset": 447840,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 576,
+      "byteOffset": 448416,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 384,
+      "byteOffset": 448992,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 449376,
+      "uri": "kmvl-apron-r5_LOD00.bin"
+    }
+  ]
+}

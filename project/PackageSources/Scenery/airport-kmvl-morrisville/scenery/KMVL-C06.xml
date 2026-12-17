@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <Polygon displayName="C06 inferred false roof" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{914CDFC9-5B53-5C7B-BAAC-BBD0D51662C1}" />
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Vertex lat="44.539052575" lon="-72.616852701" />
+    <Vertex lat="44.539073129" lon="-72.616634051" />
+    <Vertex lat="44.538971425" lon="-72.616615299" />
+    <Vertex lat="44.538950871" lon="-72.616833949" />
+  </Polygon>
+  <!-- D019 prior <SceneryObject displayName="C06 observed position, inferred tilt" instanceId="{A7278C42-9C37-56B7-A64A-2C965A213DA6}" lat="44.539012" lon="-72.616734" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="172.50000" imageComplexity="NORMAL">
+    <LibraryObject name="{015894E5-8392-56A0-8535-090A60AD289E}" scale="1.0000000" />
+  </SceneryObject> -->
+</FSData>

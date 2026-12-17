@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModelInfo version="1.1" guid="{F1BD115B-9194-5FEC-93C1-57D08E05CF78}">
+  <LODS>
+    <LOD ModelFile="kmvl-link-w1e-r2_LOD00.gltf" minSize="45" />
+    <LOD ModelFile="kmvl-link-w1e-r2_LOD01.gltf" minSize="10" />
+    <LOD ModelFile="kmvl-link-w1e-r2_LOD02.gltf" />
+  </LODS>
+</ModelInfo>

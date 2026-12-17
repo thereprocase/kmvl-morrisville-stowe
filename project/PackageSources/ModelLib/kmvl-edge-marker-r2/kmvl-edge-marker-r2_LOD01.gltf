@@ -1,0 +1,167 @@
+{
+  "asset": {
+    "version": "2.0"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "kmvl-edge-marker-r2_LOD01"
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "COLOR_0": 2,
+            "TEXCOORD_0": 4
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "kmvl-edge-marker-r2",
+      "doubleSided": false,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.9993242955691105,
+        "metallicRoughnessTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kmvl-edge-marker-r2_LOD01.bin",
+      "byteLength": 4608
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 1080
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1080,
+      "byteLength": 1080
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2160,
+      "byteLength": 1440
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3600,
+      "byteLength": 288
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3888,
+      "byteLength": 720
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 90,
+      "type": "VEC3",
+      "min": [
+        -0.21217621862888336,
+        -0.027000000700354576,
+        -0.24500000476837158
+      ],
+      "max": [
+        0.21217621862888336,
+        0.49799999594688416,
+        0.24500000476837158
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 90,
+      "type": "VEC3",
+      "min": [
+        -1.0,
+        0.0,
+        -0.866025447845459
+      ],
+      "max": [
+        1.0,
+        1.0,
+        0.866025447845459
+      ]
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 90,
+      "type": "VEC4",
+      "min": [
+        0.003501015482470393,
+        0.0300741046667099,
+        0.03310476243495941,
+        1.0
+      ],
+      "max": [
+        0.5870164036750793,
+        0.538235604763031,
+        0.6382832527160645,
+        1.0
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 144,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        89
+      ]
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 90,
+      "type": "VEC2"
+    }
+  ],
+  "images": [
+    {
+      "uri": "kmvl-edge-marker-r2-comp.png"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0
+    }
+  ]
+}

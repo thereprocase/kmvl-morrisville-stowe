@@ -2,25 +2,20 @@
 
 This repository holds the Microsoft Flight Simulator 2024 scenery of Morrisville-Stowe State Airport (KMVL).
 
-## What is source and what is generated
+## What is here
 
-- Source, edit these: the scenery XML under `project/PackageSources/Scenery/` (the airport element in
-  `KMVL.xml`, placements, exclusions, terrain), the model folders that are tracked, `tools/*.py` and their
-  input data (`tools/airfield-patches.json`, `tools/data/`).
-- Generated, do not edit by hand: the files listed under "generated files" in `.gitignore`. `tools/build.py`
-  writes them; `build-manifest.json` records them.
-- Marked blocks inside `KMVL.xml` and `KMVL-placements.xml` (between `<!-- ... written by tools/... -->` and its
-  end marker) belong to the named generator. Change the generator or its data, not the block.
+- `project/` is the complete project: scenery XML under `PackageSources/Scenery/` (the airport element in
+  `KMVL.xml`, placements, exclusions, terrain), models, materials, textures and aerial tiles.
+- Many models, textures and XML blocks were written by scripts that are not published yet. Comments may name
+  scripts, drawings or decision numbers that are not here. Edit the files in `project/` directly.
+- `archive/tools-0.5.1/` holds the generators of version 0.5.1. Do not run them against the current project:
+  they write older files over newer ones.
 
 ## Build
 
-- `python tools/build.py` (versions in `requirements.txt`) must pass, including its manifest check. After changing
-  a generator, run `python tools/build.py --update-manifest` and commit the new manifest with the change.
-- After a rebuild, commit the changed `build-manifest.json` together with the change that caused it.
-- `tools/farm_buildings.py` runs in Blender 5.1 and is not part of the build; its output is tracked.
-- The simulator step is manual: open `project/KMVL.xml` in the Project Editor (DevMode) and choose Build All.
-  Never use Save in the Scenery Editor on this project: it rewrites the hand-written airport XML from what
-  the editor understood and drops elements it does not know.
+- Open `project/KMVL.xml` in the Project Editor (DevMode) and choose Build All. Never use Save in the Scenery
+  Editor on this project: it rewrites the hand-written airport XML from what the editor understood and drops
+  elements it does not know.
 
 ## Before reporting a change as done
 
@@ -32,7 +27,8 @@ This repository holds the Microsoft Flight Simulator 2024 scenery of Morrisville
 
 ## Never commit
 
-- Imagery, photographs or drawings from third parties, or textures made from their pixels.
+- Imagery, photographs or drawings from third parties, or textures made from their pixels. The only exception is
+  public-domain State of Vermont imagery, credited in `README.md`.
 - Names, contact details, local paths, machine names or session links. Strip image metadata.
 - Simulator build output (`project/Packages`, `_PackageInt`, `PackagesMetadata`).
 

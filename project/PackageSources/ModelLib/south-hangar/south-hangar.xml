@@ -1,9 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<ModelInfo version="1.1" guid="{84C79C50-82AA-42E6-979D-25F324FCAC35}">
-  <LODS>
-    <LOD ModelFile="south-hangar-LOD00.gltf" minSize="24" />
-    <LOD ModelFile="south-hangar-LOD01.gltf" minSize="9" />
-    <LOD ModelFile="south-hangar-LOD02.gltf" minSize="2" />
-    <LOD ModelFile="south-hangar-LOD03.gltf" />
-  </LODS>
-</ModelInfo>

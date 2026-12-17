@@ -1,0 +1,44 @@
+<Material Version="1.5.0" Name="kmvl-hangar-concrete-r2" Guid="{9B6499E8-F2B2-5B4A-87A9-55D2E1507497}" Context="Ground surface" SurfaceType="CONCRETE" Type="CODE_DIFFUSE" Metal="0.000000" Rough="0.960000" Opacity="1.000000" BlendMode="Alpha Blend">
+	<TagList/>
+	<FlagList/>
+	<TextureList>
+		<Texture FileName="Textures\KMVL_HANGAR_CONCRETE_R2_ALBEDO.PNG" Binding="MTL_BITMAP_DECAL0"/>
+	</TextureList>
+	<Attributes>
+		<Diffuse Red="1.000000" Green="1.000000" Blue="1.000000"/>
+		<Emissive Red="0.000000" Green="0.000000" Blue="0.000000"/>
+		<UVScale U="1.000000" V="1.000000"/>
+		<UVRotate>0.000000</UVRotate>
+		<TwoSided>TRUE</TwoSided>
+		<FlipBackface>FALSE</FlipBackface>
+		<NoCastShadow>FALSE</NoCastShadow>
+		<SurfaceTypeOnTransparent>FALSE</SurfaceTypeOnTransparent>
+		<Labels/>
+		<ExtraParameters>
+			<Parameter Value="0.000000"/>
+			<Parameter Value="0.000000"/>
+			<Parameter Value="0.000000"/>
+			<Parameter Value="0.000000"/>
+			<Parameter Value="0.100000"/>
+			<Parameter Value="20.000000"/>
+			<Parameter Value="1.000000"/>
+			<Parameter Value="0.240000"/>
+			<Parameter Value="1.000000"/>
+			<Parameter Value="1.000000"/>
+			<Parameter Value="1.000000"/>
+			<Parameter Value="1.000000"/>
+			<Parameter Value="0.000000"/>
+			<Parameter Value="1.000000"/>
+			<Parameter Value="1.000000"/>
+			<Parameter Value="20.000000"/>
+			<Parameter Value="0.000000"/>
+			<Parameter Value="0.000000"/>
+			<Parameter Value="0.000000"/>
+			<Parameter Value="0.000000"/>
+			<Parameter Value="0.000000"/>
+			<Parameter Value="0.000000"/>
+			<Parameter Value="0.000000"/>
+			<Parameter Value="0.000000"/>
+		</ExtraParameters>
+	</Attributes>
+</Material>

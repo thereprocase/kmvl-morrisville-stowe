@@ -1,0 +1,7 @@
+<ModelInfo version="1.1" guid="{9EB09CE0-719F-57D4-AC0C-581833A6BF4E}">
+  <LODS>
+    <LOD ModelFile="kmvl-f08-pair-05-r2_LOD00.gltf" minSize="106"/>
+    <LOD ModelFile="kmvl-f08-pair-05-r2_LOD01.gltf" minSize="32"/>
+    <LOD ModelFile="kmvl-f08-pair-05-r2_LOD02.gltf"/>
+  </LODS>
+</ModelInfo>

@@ -1,0 +1,7 @@
+<ModelInfo version="1.1" guid="{BB639748-D33E-5404-BEE0-43CF22B595D4}">
+  <LODS>
+    <LOD ModelFile="kmvl-f08-fence-02_LOD00.gltf" minSize="76"/>
+    <LOD ModelFile="kmvl-f08-fence-02_LOD01.gltf" minSize="24"/>
+    <LOD ModelFile="kmvl-f08-fence-02_LOD02.gltf"/>
+  </LODS>
+</ModelInfo>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <Polygon displayName="F12 W1-W3 false grey block" altitude="222">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{EB881D8E-6138-545C-8E5F-6953DCE6FEE4}" />
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Vertex lat="44.536354941" lon="-72.617476021" />
+    <Vertex lat="44.536363939" lon="-72.617236581" />
+    <Vertex lat="44.535896027" lon="-72.617123163" />
+    <Vertex lat="44.535878030" lon="-72.617236581" />
+    <Vertex lat="44.535752054" lon="-72.617236581" />
+    <Vertex lat="44.535743056" lon="-72.617450817" />
+    <Vertex lat="44.535959015" lon="-72.617501225" />
+    <Vertex lat="44.535977012" lon="-72.617387806" />
+  </Polygon>
+</FSData>

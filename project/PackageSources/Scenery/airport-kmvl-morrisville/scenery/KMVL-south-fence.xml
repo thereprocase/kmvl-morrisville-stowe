@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <!-- u1/u2 alignment. Inferred 1.8 m galvanised chain link. D stops in shadow. R1 placements in archive/fence-001. -->
+  <SceneryObject displayName="Fabric AB" instanceId="{F95B67B7-4B42-5586-B061-37AF82E56081}" lat="44.5360240074" lon="-72.6159052345" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="351.7499054" imageComplexity="NORMAL">
+    <LibraryObject name="{F293D565-BAA2-5FED-84C2-16AB143BC662}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric BC" instanceId="{88EA9FF2-0C6C-5E28-98D8-D1F425AC2DAD}" lat="44.5360035832" lon="-72.6161025119" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="268.4030165" imageComplexity="NORMAL">
+    <LibraryObject name="{6F38339E-29A2-524E-8FB0-6D833445F37C}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric CD" instanceId="{E8FF1813-BDA3-5A53-B476-962C548B8EBE}" lat="44.5354653282" lon="-72.6160814954" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="166.3162369" imageComplexity="NORMAL">
+    <LibraryObject name="{FDFC64CB-463D-584F-8AD9-169082025ACE}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-ab-00-r4" instanceId="{C5401C00-111C-58D3-AEF5-DB3048478DC9}" lat="44.5360137953" lon="-72.6160038732" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{C5401C00-111C-58D3-AEF5-DB3048478DC9}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-bc-01-r4" instanceId="{E7BB330F-093B-5AF0-ADFD-E4B57B481371}" lat="44.5358421067" lon="-72.6160962070" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{E7BB330F-093B-5AF0-ADFD-E4B57B481371}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-bc-11-r4" instanceId="{FB3F8CAA-6907-5041-AC7F-A300294734E6}" lat="44.5355729792" lon="-72.6160856987" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{FB3F8CAA-6907-5041-AC7F-A300294734E6}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-cd-01-r4" instanceId="{BD2E0A6E-42CE-5444-8629-151BF8ECE94A}" lat="44.5354826569" lon="-72.6159818175" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{BD2E0A6E-42CE-5444-8629-151BF8ECE94A}" scale="1" />
+  </SceneryObject>
+</FSData>

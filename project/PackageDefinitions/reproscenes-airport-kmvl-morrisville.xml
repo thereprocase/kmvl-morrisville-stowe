@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<AssetPackage Version="0.5.1">
+<AssetPackage Version="0.6.0">
   <ItemSettings>
     <ContentType>SCENERY</ContentType>
-    <Title>KMVL Morrisville-Stowe</Title>
+    <Title>KMVL Morrisville Stowe Beta</Title>
     <Manufacturer>reproscenes</Manufacturer>
     <Creator>Repro</Creator>
   </ItemSettings>

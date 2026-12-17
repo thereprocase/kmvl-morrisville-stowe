@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <!-- D-015 pipe exception. D-016 inferred contractor yard, stock cones and container optional. -->
+  <SceneryObject displayName="D-016 inferred yard kmvl-site-black-stack-r5 1 inferred" instanceId="{D16B38D8-DE68-5DB5-968E-9A62C1F06C90}" lat="44.5350089186" lon="-72.6154926214" heading="88.377" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" imageComplexity="NORMAL">
+    <LibraryObject name="{752B84D9-9485-505C-88FC-4073890E3468}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="D-016 inferred yard kmvl-site-pale-stack-r5 1 inferred" instanceId="{C5885A2F-C278-58DA-9736-F453672A39FF}" lat="44.5350098106" lon="-72.6154485317" heading="88.377" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" imageComplexity="NORMAL">
+    <LibraryObject name="{9725D7E4-2721-57B3-BACB-3873CE8C143B}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="D-016 inferred yard container INISCENE_LIBRARY_Shipping_Container_20ft_SANDY inferred" instanceId="{A815CB9B-F6DB-59DA-8704-BBB29AA8249C}" lat="44.5349658565" lon="-72.6153963588" heading="178.377" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" imageComplexity="NORMAL">
+    <LibraryObject name="{6EDA905D-1765-4DA0-9374-C24D7D8FFC77}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="D-016 inferred yard cone-W1 Traffic_Cone01_70cm_Orange inferred" instanceId="{B7BFEFF2-6DFF-5FCE-84FD-FA1876A86709}" lat="44.5350626319" lon="-72.6155073601" heading="178.377" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" imageComplexity="NORMAL">
+    <LibraryObject name="{E0506FDB-79DA-4129-83B0-46ED73832125}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="D-016 inferred yard cone-W2 Traffic_Cone01_70cm_Orange inferred" instanceId="{26662208-BE6E-5C2C-AB15-158F8090CA69}" lat="44.5350631416" lon="-72.6154821659" heading="178.377" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" imageComplexity="NORMAL">
+    <LibraryObject name="{E0506FDB-79DA-4129-83B0-46ED73832125}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="D-016 inferred yard cone-W3 Traffic_Cone01_70cm_Orange inferred" instanceId="{3AD930EF-2F26-5D9F-8C06-BDA59A419D7C}" lat="44.5350635239" lon="-72.6154632703" heading="178.377" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" imageComplexity="NORMAL">
+    <LibraryObject name="{E0506FDB-79DA-4129-83B0-46ED73832125}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="D-016 inferred yard cone-E1 Traffic_Cone01_70cm_Orange inferred" instanceId="{47884397-5EBC-5F5C-8A8B-02FB0E7B74FC}" lat="44.5350654354" lon="-72.6153687923" heading="178.377" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" imageComplexity="NORMAL">
+    <LibraryObject name="{E0506FDB-79DA-4129-83B0-46ED73832125}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="D-016 inferred yard cone-E2 Traffic_Cone01_70cm_Orange inferred" instanceId="{31FAE078-11E8-57A3-8026-DD36A63E192E}" lat="44.5350657412" lon="-72.6153536758" heading="178.377" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" imageComplexity="NORMAL">
+    <LibraryObject name="{E0506FDB-79DA-4129-83B0-46ED73832125}" scale="1" />
+  </SceneryObject>
+</FSData>

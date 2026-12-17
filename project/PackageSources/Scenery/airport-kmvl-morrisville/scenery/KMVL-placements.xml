@@ -2,42 +2,35 @@
 <FSData version="9.0">
   <ExclusionRectangle latitudeMinimum="44.53554615" latitudeMaximum="44.53571815" longitudeMinimum="-72.61597325" longitudeMaximum="-72.61552525" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE"/>
   <SceneryObject displayName="KMVL south hangar" instanceId="{035D6574-DC10-5380-983A-611523127CC5}" lat="44.535632150" lon="-72.615749250" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="179.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{84C79C50-82AA-42E6-979D-25F324FCAC35}" scale="1"/>
+    <!-- Original south-hangar. Revert by restoring this reference: <LibraryObject name="{84C79C50-82AA-42E6-979D-25F324FCAC35}" scale="1"/> -->
+    <LibraryObject name="{639A86FF-8361-52DC-A27D-BDD809B8649A}" scale="1"/>
   </SceneryObject>
   <ExclusionRectangle latitudeMinimum="44.53861015419485" latitudeMaximum="44.5389016437935" longitudeMinimum="-72.61628707497077" longitudeMaximum="-72.61603574732456" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE"/>
   <SceneryObject displayName="Stepped northwest hangar" instanceId="{3be0a008-eafc-5199-acad-9cb92bd1798a}" lat="44.5387559" lon="-72.61612725" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="268.3000" imageComplexity="NORMAL">
-    <LibraryObject name="{3DA0C230-208C-51C6-BCEF-151822B3A98B}" scale="1"/>
+    <LibraryObject name="{3377DFE1-C49D-526C-B0F2-7EEF44DBCAC8}" scale="1"/>
   </SceneryObject>
   <ExclusionRectangle latitudeMinimum="44.5385624496541" latitudeMaximum="44.53886029445346" longitudeMinimum="-72.61575700576495" longitudeMaximum="-72.61557123830636" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE"/>
   <SceneryObject displayName="Long northeast hangar" instanceId="{aa9aa1a0-0c67-509e-9d16-32210f8232f5}" lat="44.53871137" lon="-72.61566412" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="88.3000" imageComplexity="NORMAL">
-    <LibraryObject name="{551778F0-C858-539C-A33D-28C7E291CA8A}" scale="1"/>
+    <LibraryObject name="{3568A06C-4708-500E-AE56-15D319969EAE}" scale="1"/>
   </SceneryObject>
   <ExclusionRectangle latitudeMinimum="44.537974433370195" latitudeMaximum="44.53820540555285" longitudeMinimum="-72.61630040460673" longitudeMaximum="-72.61600430407107" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE"/>
   <SceneryObject displayName="Large white-roof apron hangar" instanceId="{2c27266c-adaa-529f-89a5-cf2eda94b706}" lat="44.53808992" lon="-72.61615235" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="268.3000" imageComplexity="NORMAL">
-    <LibraryObject name="{7021C52E-C834-5D54-AC08-19C676D186C1}" scale="1"/>
+    <LibraryObject name="{0010F2F0-53F9-5D1F-841F-75C16A937AFB}" scale="1"/>
   </SceneryObject>
   <ExclusionRectangle latitudeMinimum="44.5376636828751" latitudeMaximum="44.53776310465602" longitudeMinimum="-72.61665865290607" longitudeMaximum="-72.61633659606495" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE"/>
   <SceneryObject displayName="Southern west-row hangar" instanceId="{add062ea-5138-5a1d-b351-eb9737e55cea}" lat="44.53771339" lon="-72.61649762" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="178.3000" imageComplexity="NORMAL">
-    <LibraryObject name="{D8C904D2-664B-52B5-B053-C25837B3CA8F}" scale="1"/>
+    <LibraryObject name="{F63E6A9A-B66B-52D3-BC10-A9DF980BDE5B}" scale="1"/>
   </SceneryObject>
   <ExclusionRectangle latitudeMinimum="44.53768073078534" latitudeMaximum="44.537822433056654" longitudeMinimum="-72.61623373723978" longitudeMaximum="-72.61599413086006" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE"/>
   <SceneryObject displayName="Small central apron hangar" instanceId="{069b0cfd-480c-531c-9fda-73a0ab85c68c}" lat="44.53775158" lon="-72.61611393" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="268.3000" imageComplexity="NORMAL">
-    <LibraryObject name="{060F5F77-8276-5737-A35C-3B29A706B5ED}" scale="1"/>
+    <LibraryObject name="{6F4705FF-4BAB-504D-B3D6-66C441802381}" scale="1"/>
   </SceneryObject>
   <ExclusionRectangle latitudeMinimum="44.53741256799616" latitudeMaximum="44.537645963362635" longitudeMinimum="-72.61630749356485" longitudeMaximum="-72.61598240356814" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE"/>
   <SceneryObject displayName="Gray-roof central apron hangar" instanceId="{9aa15f0c-e3b3-57ea-ba19-7fffe5de9a8b}" lat="44.53752927" lon="-72.61614495" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="268.3000" imageComplexity="NORMAL">
-    <LibraryObject name="{1013C64C-49B6-54C7-BCE8-99C99DD0E5D4}" scale="1"/>
+    <LibraryObject name="{16FAEA95-2035-5E36-ACA9-4FE12214D4C0}" scale="1"/>
   </SceneryObject>
   <ExclusionRectangle latitudeMinimum="44.53602402267512" latitudeMaximum="44.53627955322635" longitudeMinimum="-72.61591400194838" longitudeMaximum="-72.6157312446587" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE"/>
   <SceneryObject displayName="Upper south hangar" instanceId="{32c04cb7-14af-5b28-8988-96df94f50005}" lat="44.53615179" lon="-72.61582262" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="268.3000" imageComplexity="NORMAL">
-    <LibraryObject name="{AD6E93BC-E934-51C1-979D-89C795A3C47F}" scale="1"/>
+    <LibraryObject name="{A8EDAFB4-5621-5851-9952-94BC925F3A17}" scale="1"/>
   </SceneryObject>
-  <!-- site heaps: written by tools/make_site_mounds.py -->
-  <SceneryObject displayName="KMVL site gravel heap 1" instanceId="{7116E26D-EF50-58D6-828D-F6F9B65CAAF3}" lat="44.535704164" lon="-72.614499032" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="99.0" imageComplexity="VERY_SPARSE"><LibraryObject name="{14F1F15B-F468-55F0-BE69-8F6A0C6AA9B0}" scale="1"/></SceneryObject>
-  <SceneryObject displayName="KMVL site gravel heap 2" instanceId="{E663CF16-6D13-55FF-8F78-89E47FE967A0}" lat="44.535478278" lon="-72.614540497" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="200.7" imageComplexity="VERY_SPARSE"><LibraryObject name="{58D4534F-2D4F-510B-A11B-C3854D8F461E}" scale="1"/></SceneryObject>
-  <SceneryObject displayName="KMVL site gravel heap 3" instanceId="{E7113424-3EE4-542F-80DF-AC64BBC254C4}" lat="44.535047042" lon="-72.614498170" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="69.4" imageComplexity="VERY_SPARSE"><LibraryObject name="{0D917D9F-9C89-5255-A44A-40A1FE22D601}" scale="1"/></SceneryObject>
-  <SceneryObject displayName="KMVL site soil heap 1" instanceId="{7AEA7DC0-AFCC-5419-9248-C95D7289A0C1}" lat="44.535415974" lon="-72.615395316" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="184.9" imageComplexity="VERY_SPARSE"><LibraryObject name="{51C661F9-5A3A-5B9C-B027-3736D3E0B8B4}" scale="1"/></SceneryObject>
-  <SceneryObject displayName="KMVL site soil heap 2" instanceId="{A7DFD0D8-3765-513F-AC93-18F1E6B589C8}" lat="44.535554207" lon="-72.615236908" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="219.9" imageComplexity="VERY_SPARSE"><LibraryObject name="{A1828AEC-A25B-5CA7-8385-E6577D97D66F}" scale="1"/></SceneryObject>
-  <SceneryObject displayName="KMVL site soil heap 3" instanceId="{1CB6B7F2-E933-5033-981D-CBF7A23CFF53}" lat="44.535957695" lon="-72.615315955" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="47.9" imageComplexity="VERY_SPARSE"><LibraryObject name="{03DD7DB7-AF38-5A93-8521-12B880491008}" scale="1"/></SceneryObject>
-  <!-- end of site heaps -->
 </FSData>

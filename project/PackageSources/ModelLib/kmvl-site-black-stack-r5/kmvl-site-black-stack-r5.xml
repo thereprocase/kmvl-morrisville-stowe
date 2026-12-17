@@ -1,0 +1,7 @@
+<ModelInfo version="1.1" guid="{752B84D9-9485-505C-88FC-4073890E3468}">
+  <LODS>
+    <LOD ModelFile="kmvl-site-black-stack-r5_LOD00.gltf" minSize="10"/>
+    <LOD ModelFile="kmvl-site-black-stack-r5_LOD01.gltf" minSize="2"/>
+    <LOD ModelFile="kmvl-site-black-stack-r5_LOD02.gltf"/>
+  </LODS>
+</ModelInfo>

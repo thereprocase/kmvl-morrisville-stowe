@@ -1,0 +1,7 @@
+<ModelInfo version="1.1" guid="{F6ED81C7-19D4-5ED2-B1FE-0100A5941B69}">
+  <LODS>
+    <LOD ModelFile="kmvl-road-c05-r1_LOD00.gltf" minSize="18"/>
+    <LOD ModelFile="kmvl-road-c05-r1_LOD01.gltf" minSize="5"/>
+    <LOD ModelFile="kmvl-road-c05-r1_LOD02.gltf"/>
+  </LODS>
+</ModelInfo>

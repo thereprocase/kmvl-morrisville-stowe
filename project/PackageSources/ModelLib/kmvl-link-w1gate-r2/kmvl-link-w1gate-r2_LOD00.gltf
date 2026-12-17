@@ -1,0 +1,163 @@
+{
+  "asset": {
+    "version": "2.0"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "kmvl-link-w1gate-r2_LOD00"
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "COLOR_0": 2,
+            "TEXCOORD_0": 4
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "kmvl-link-w1gate-r2",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.88,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.35
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kmvl-link-w1gate-r2_LOD00.bin",
+      "byteLength": 36300
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 8712
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8712,
+      "byteLength": 8712
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 17424,
+      "byteLength": 11616
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29040,
+      "byteLength": 1452
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 30492,
+      "byteLength": 5808
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 726,
+      "type": "VEC3",
+      "min": [
+        -0.00013863109052181244,
+        0.02284756861627102,
+        -0.03400000184774399
+      ],
+      "max": [
+        1.49013352394104,
+        1.7624503374099731,
+        0.0560000017285347
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 726,
+      "type": "VEC3",
+      "min": [
+        -0.9238845705986023,
+        -0.9238684773445129,
+        -0.9238819479942322
+      ],
+      "max": [
+        0.9238845705986023,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 726,
+      "type": "VEC4",
+      "min": [
+        0.267358060183772,
+        0.2976526404492112,
+        0.3066347662031576,
+        1.0
+      ],
+      "max": [
+        0.3297290329675149,
+        0.36360389792055325,
+        0.37361502464620194,
+        1.0
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 726,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        725
+      ]
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 726,
+      "type": "VEC2"
+    }
+  ],
+  "images": [
+    {
+      "uri": "kmvl-link-r2.png"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0
+    }
+  ]
+}

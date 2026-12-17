@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <!-- ga1 printed tubes. Segment count and diameter inferred. -->
+  <SceneryObject displayName="F07 wrapped row 1" instanceId="{81AC403D-F2CD-500E-AB7A-0FCB4FCB9776}" lat="44.5396538567" lon="-72.6159720492" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{C8A77533-79FD-5261-9492-028EA572EE64}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="F07 wrapped row 2" instanceId="{CEB3EDC2-EBBC-5356-B78C-8FDACD92870C}" lat="44.5396396753" lon="-72.6159392707" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{7353D934-21C1-5AB8-B117-8E6A3C019418}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="F07 wrapped row 3" instanceId="{ADEF6241-9C5F-5447-9301-25EBFF4B3ED7}" lat="44.5396485387" lon="-72.6159052539" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{797C8C05-313C-5119-B246-5FCD1AE5C0DD}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="F07 wrapped row 4" instanceId="{6CA43330-66CC-5E15-92C4-ACB32CDA16C9}" lat="44.5398258053" lon="-72.6158718529" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{6E5A42A2-6DF7-5E7E-B835-BC2CCBD1F399}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="F07 wrapped row 5" instanceId="{F0326ACB-6DA6-525D-95B5-EC36ECEA6698}" lat="44.5395864953" lon="-72.6158512013" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{79ADA882-1DDA-5DBB-ABC5-288ABAE51823}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="F07 wrapped row 6" instanceId="{82405867-84B8-5C8D-8E2C-3FBAEAA0EC42}" lat="44.5398063060" lon="-72.6158033749" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{2EE2C7A2-613F-5D71-8B8A-0F8B8AEA1E4F}" scale="1" />
+  </SceneryObject>
+</FSData>

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <!-- Inferred beacon site and mast height. Paired night lights in mast r2. -->
+  <SceneryObject displayName="KMVL beacon mast" instanceId="{757AD454-81D8-5937-964B-31512060DD43}" lat="44.5385511204" lon="-72.6161626851" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{845F0E7C-8B5F-5163-B65E-EB9C931B5CF1}" scale="1" />
+  </SceneryObject>
+  <!-- Build 20 standalone optic retired. Restore with mast r1.
+  <SceneryObject displayName="KMVL rotating airport beacon" instanceId="{C10F5277-0533-55DC-AAD9-076AF8AB35DC}" lat="44.5385511204" lon="-72.6161626851" alt="15.65" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL"><Beacon type="CIVILIAN" baseType="AIRPORT" /></SceneryObject>
+  -->
+  <!-- Inferred fuel layout and slab. North apron offset from N-NE. -->
+  <SceneryObject displayName="KMVL self service fuel" instanceId="{EB2F3487-35A5-5951-BEF9-6AB0B73F575F}" lat="44.5386291199" lon="-72.6154219566" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="178.3770000" imageComplexity="NORMAL">
+    <LibraryObject name="{96CBF8B1-82B2-53E8-AED7-A4D960299609}" scale="1" />
+  </SceneryObject>
+  <!-- VTrans relocation fit. Measured circle translated with cone. -->
+  <SceneryObject displayName="KMVL plan-based relocated circle wind cone" instanceId="{91C03D3A-AE5D-5C32-9336-E3EDBAE13F6A}" lat="44.533485" lon="-72.615371" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="0" imageComplexity="NORMAL">
+    <Windsock containerTitle="Windsock" lighted="TRUE" poleHeight="6.1" sockLength="2.4" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 01" instanceId="{B1D2C253-BB5E-5AB8-8000-69DDFA600E0C}" lat="44.533622025" lon="-72.615378680" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="177.7082" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 02" instanceId="{4A71AF15-B048-514D-BF34-8FA360E86681}" lat="44.533615464" lon="-72.615430169" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="162.0560" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 03" instanceId="{D967EB01-2EF6-57E3-BDFD-D979E4C3E40B}" lat="44.533599227" lon="-72.615477269" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="146.4038" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 04" instanceId="{05008E9F-9BE7-5504-BEE6-CD911E9775CC}" lat="44.533574519" lon="-72.615516488" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="130.7516" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 05" instanceId="{41E81BE2-7BDC-550D-A4C7-5F5A71DF6A82}" lat="44.533543171" lon="-72.615544917" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="115.0995" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 06" instanceId="{570C1DA7-C45F-5922-85DA-AB1213A4C12E}" lat="44.533507509" lon="-72.615560447" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="99.4473" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 07" instanceId="{665B8B75-AF52-5EF0-84AC-051B7DF8EF8B}" lat="44.533470178" lon="-72.615561927" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="83.7951" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 08" instanceId="{383C28B1-6633-5CF1-AB77-0C6BD86CA7AF}" lat="44.533433946" lon="-72.615549247" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="68.1430" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 09" instanceId="{0A033D87-6BA1-574B-BAD1-6F4028A5150A}" lat="44.533401500" lon="-72.615523346" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="52.4908" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 10" instanceId="{EF5C387A-DFA2-5A81-937F-7C425EC2A369}" lat="44.533375248" lon="-72.615486147" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="36.8386" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 11" instanceId="{AC49D128-58E1-594B-8723-5BDC8F0C6737}" lat="44.533357135" lon="-72.615440408" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="21.1864" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 12" instanceId="{11E08D14-30B7-5738-97CC-A4FB20BF28EF}" lat="44.533348505" lon="-72.615389522" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="5.5342" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 13" instanceId="{BB8CF53C-12CB-5A55-906B-6B72A6B59615}" lat="44.533349998" lon="-72.615337261" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="349.8821" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 14" instanceId="{E84FA1F2-AA84-5708-A975-07430CBC13B8}" lat="44.533361504" lon="-72.615287503" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="334.2299" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 15" instanceId="{3C33FAB7-0E20-5806-B315-E50F45F3394F}" lat="44.533382169" lon="-72.615243938" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="318.5777" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 16" instanceId="{11E0EFE6-4F3C-53DF-8825-2B2674B97C21}" lat="44.533410461" lon="-72.615209796" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="302.9256" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 17" instanceId="{7ECED246-C2F0-5F72-A142-A154561382D0}" lat="44.533444281" lon="-72.615187609" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="287.2734" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 18" instanceId="{9EAE98C0-C6D9-550B-93D8-B9CB73CF153A}" lat="44.533481120" lon="-72.615179025" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="271.6212" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 19" instanceId="{7CF4E455-8E39-572D-BA83-7DAB31E48C95}" lat="44.533518248" lon="-72.615184677" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="255.9690" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 20" instanceId="{2BE05579-3F6F-5164-B213-945CB144151B}" lat="44.533552909" lon="-72.615204149" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="240.3169" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 21" instanceId="{8C8D56A1-CCCA-52CB-9292-6DAA58DCC0FD}" lat="44.533582534" lon="-72.615235995" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="224.6647" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 22" instanceId="{C03A8E28-A571-577D-B44E-2BAEEF500194}" lat="44.533604926" lon="-72.615277854" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="209.0125" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="KMVL circle marker 23" instanceId="{279C4FEE-CA55-5C19-B4DE-619E198AECA6}" lat="44.533618423" lon="-72.615326622" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="193.3603" imageComplexity="NORMAL">
+    <LibraryObject name="{B8484A01-D676-54C7-940E-26851236B857}" scale="1" />
+  </SceneryObject>
+</FSData>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <!-- Inferred grass staging s 447 c -83.2. Build 19 stock 11, default paint. -->
+  <SceneryObject displayName="KMVL Glider" instanceId="{4B8F3A61-3041-5132-91C7-C31AFA6B4625}" lat="44.5332815560" lon="-72.6149979532" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="358.377" imageComplexity="NORMAL">
+    <LibraryObject name="{8C904E4A-3615-48E7-AE2F-B2053BFB6440}" scale="1" />
+  </SceneryObject>
+  <!-- Inferred grass staging s 470 c -82. Build 19 stock 12, default paint. -->
+  <SceneryObject displayName="KMVL Tow" instanceId="{665B8FD2-FFD0-516E-B86E-E60C0C535414}" lat="44.5334887399" lon="-72.6149910461" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="358.377" imageComplexity="NORMAL">
+    <SimObject containerTitle="C172SP G1000 Tow" />
+  </SceneryObject>
+  <!-- Inferred grass staging s 623 c -97.5. Build 19 stock 10, default paint. -->
+  <SceneryObject displayName="KMVL C172 south" instanceId="{35AF2567-3CA0-5AD9-A4A7-F08BBE609459}" lat="44.5348609784" lon="-72.6152409108" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="88.377" imageComplexity="NORMAL">
+    <SimObject containerTitle="Asobo PassiveAircraft C172" />
+  </SceneryObject>
+  <!-- Inferred grass staging s 642 c -97.5. Build 19 stock 10, default paint. -->
+  <SceneryObject displayName="KMVL C172 north" instanceId="{F06191F7-2E1E-5A12-A095-9A1B30446F3B}" lat="44.5350318777" lon="-72.6152476924" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="88.377" imageComplexity="NORMAL">
+    <SimObject containerTitle="Asobo PassiveAircraft C172" />
+  </SceneryObject>
+</FSData>

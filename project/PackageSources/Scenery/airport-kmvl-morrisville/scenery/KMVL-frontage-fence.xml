@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FSData version="9.0">
+  <!-- F01 to F08. Inferred 1.8 m galvanised chain link. Tree breaks and G1 open. G2 opening observed, closed double swing inferred. W1 north gate inferred. -->
+  <SceneryObject displayName="Fabric N1" instanceId="{EBD9E708-71EC-58F9-A0E1-349828F5F0AD}" lat="44.5384796255" lon="-72.6168266703" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="266.8335349" imageComplexity="NORMAL">
+    <LibraryObject name="{81AD1F79-7946-53FF-8B95-8FB28511B9F0}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric N2" instanceId="{C6033BB5-7810-576C-AEBC-9E1F43561F48}" lat="44.5381763253" lon="-72.6168028437" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="266.7749093" imageComplexity="NORMAL">
+    <LibraryObject name="{62637307-5EFB-5B40-BC05-0A177C99033F}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric N3" instanceId="{551A258A-BAA2-5FA3-997E-530FE5B2B3D5}" lat="44.5379338940" lon="-72.6167758366" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="264.0202062" imageComplexity="NORMAL">
+    <LibraryObject name="{70CE7A30-1A38-581A-B907-A74F393E6EDA}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric N4" instanceId="{6D762506-2FEB-54A5-887A-51FE0EC843FF}" lat="44.5375698076" lon="-72.6167216046" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="263.6492869" imageComplexity="NORMAL">
+    <LibraryObject name="{23EC4E88-DF4D-5458-9A09-D0524864C405}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric L1" instanceId="{FB983F63-3CCC-5215-B273-569A7914204A}" lat="44.5371666934" lon="-72.6166587706" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="176.4202601" imageComplexity="NORMAL">
+    <LibraryObject name="{F0D38645-3639-5821-B25D-808AD8C4E010}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric L2" instanceId="{593B3F2C-6F97-568D-BF40-F3D8DA948E5F}" lat="44.5371891035" lon="-72.6161188587" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="178.0806968" imageComplexity="NORMAL">
+    <LibraryObject name="{4DF93F50-7411-5F1C-A4A7-5FDFB39D0D34}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric T1" instanceId="{4ADA6964-1D1E-5F87-B72B-ED6082A2D310}" lat="44.5370786133" lon="-72.6157010732" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="268.0672328" imageComplexity="NORMAL">
+    <LibraryObject name="{BE5BD47C-71DC-5DCF-ABD8-AC365BD54C8A}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric T2a" instanceId="{593BE3C2-4AD4-5184-BD6A-E5EA06E32156}" lat="44.5367274187" lon="-72.6158167429" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="280.6005955" imageComplexity="NORMAL">
+    <LibraryObject name="{90198B15-EBE0-5B7D-A3A3-5B80D089F12C}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric T2b" instanceId="{86DD28B5-192D-5144-852B-EDD091FC2E98}" lat="44.5366358290" lon="-72.6158407496" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="274.1379368" imageComplexity="NORMAL">
+    <LibraryObject name="{5AB73F4E-53AC-5934-ABE7-D24F9BEFB8DD}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric S1a" instanceId="{C6D3C3E4-1C20-56BF-B913-967E9AF33253}" lat="44.5354639856" lon="-72.6157700251" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="262.9463913" imageComplexity="NORMAL">
+    <LibraryObject name="{E45F857A-97DA-5335-9716-97AB1ED5230E}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric S1b" instanceId="{4F335190-48F2-569A-A900-F2A3293F7850}" lat="44.5353289262" lon="-72.6157466206" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="257.9000222" imageComplexity="NORMAL">
+    <LibraryObject name="{35A00F5D-FE10-536C-B67A-8BF672450DAA}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric S1c" instanceId="{26E91558-48C3-584B-8DAE-9787676EBFF9}" lat="44.5350601235" lon="-72.6156659152" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="263.2542974" imageComplexity="NORMAL">
+    <LibraryObject name="{1F681A1C-6B31-562C-8DAF-52E91552E994}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric W1ne" instanceId="{4C100871-E028-5570-A180-1416E9879EE1}" lat="44.5328777875" lon="-72.6152653980" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.7925775" imageComplexity="NORMAL">
+    <LibraryObject name="{677AF92A-9899-5375-B4D2-7AFC1E9E605D}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric W1e" instanceId="{FF4A29B2-C04A-5B84-8A18-D1F708067292}" lat="44.5328757999" lon="-72.6150641845" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="269.1468273" imageComplexity="NORMAL">
+    <LibraryObject name="{F1BD115B-9194-5FEC-93C1-57D08E05CF78}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric W1s" instanceId="{08E6E58D-833F-5678-BF4F-A9A045BDB8AA}" lat="44.5327600003" lon="-72.6150617694" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="0.0951877" imageComplexity="NORMAL">
+    <LibraryObject name="{5D49EBBF-A6F9-5857-995D-432B012311A0}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric W1w" instanceId="{4FB9E833-1158-5C28-9E90-3947AA3E475D}" lat="44.5327603553" lon="-72.6153610223" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="90.3861875" imageComplexity="NORMAL">
+    <LibraryObject name="{C18BE99F-DEB0-50EB-A436-10DBCC3CE3BB}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Fabric W1nw" instanceId="{D9A81A50-2807-5670-9CB2-C8649F45F2DA}" lat="44.5328787210" lon="-72.6153599049" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.7925775" imageComplexity="NORMAL">
+    <LibraryObject name="{3D3ADEF6-EDC0-5963-8FBB-34483D14C89F}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Closed G2" instanceId="{931B9161-CD81-502A-B0E7-7999B6D897BB}" lat="44.5371675010" lon="-72.6157045690" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="268.3914509" imageComplexity="NORMAL">
+    <LibraryObject name="{EC257D7D-20A1-5508-9464-9CD3CD3B2DD4}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Closed W1gate" instanceId="{CD30146C-718E-53F0-9A0A-811D39444DFB}" lat="44.5328779742" lon="-72.6152842994" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.7925775" imageComplexity="NORMAL">
+    <LibraryObject name="{20888805-4FD8-5285-B177-27D2E99AECC0}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-n1-00-r4" instanceId="{4CE0D91D-C5AD-5A59-ADFE-B5A04F669A88}" lat="44.5383746554" lon="-72.6168185374" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{4CE0D91D-C5AD-5A59-ADFE-B5A04F669A88}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-n2-00-r4" instanceId="{A1201E22-0A59-5E6A-B644-DCFCEED4D815}" lat="44.5380749355" lon="-72.6167948425" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{A1201E22-0A59-5E6A-B644-DCFCEED4D815}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-n3-00-r4" instanceId="{63E06853-BB81-5D70-81AA-C25D2D711720}" lat="44.5378044976" lon="-72.6167568542" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{63E06853-BB81-5D70-81AA-C25D2D711720}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-n4-00-r4" instanceId="{666A6469-ED32-5D75-A11F-A4ABBB369E1E}" lat="44.5374891848" lon="-72.6167090378" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{666A6469-ED32-5D75-A11F-A4ABBB369E1E}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-n4-08-r4" instanceId="{EDDEC6BF-A395-55E1-8558-C80272052829}" lat="44.5372741905" lon="-72.6166755263" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{EDDEC6BF-A395-55E1-8558-C80272052829}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-l1-01-r4" instanceId="{AC3B858A-6A64-5CC2-9F31-3DD5DB93BB29}" lat="44.5371714495" lon="-72.6165522984" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{AC3B858A-6A64-5CC2-9F31-3DD5DB93BB29}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-l1-07-r4" instanceId="{22DCCE80-4700-5E3E-9E12-3B91F9CD144A}" lat="44.5371825470" lon="-72.6163038634" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{22DCCE80-4700-5E3E-9E12-3B91F9CD144A}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-l2-00-r4" instanceId="{7B5F2AC2-5D21-5CEB-8004-89286B7EB21B}" lat="44.5371906054" lon="-72.6160560885" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{7B5F2AC2-5D21-5CEB-8004-89286B7EB21B}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-t1-00-r4" instanceId="{5C640E47-1019-57BF-93A1-350061DF65E9}" lat="44.5370554248" lon="-72.6156999772" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{5C640E47-1019-57BF-93A1-350061DF65E9}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-t2a-00-r4" instanceId="{E457DF49-1AB3-5392-A0FA-B9E79202DCD4}" lat="44.5366816238" lon="-72.6158287462" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{E457DF49-1AB3-5392-A0FA-B9E79202DCD4}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-t2b-01-r4" instanceId="{EEDBC698-F357-5A83-800A-972BC86D6E38}" lat="44.5365335307" lon="-72.6158511146" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{EEDBC698-F357-5A83-800A-972BC86D6E38}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-t2b-08-r4" instanceId="{CF24F797-CD55-5DE0-B674-7F72B8C7040C}" lat="44.5363545088" lon="-72.6158692533" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{CF24F797-CD55-5DE0-B674-7F72B8C7040C}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-s1a-00-r4" instanceId="{EF14758B-4789-5137-A8D7-E5320964E70C}" lat="44.5354099618" lon="-72.6157606633" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{EF14758B-4789-5137-A8D7-E5320964E70C}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-s1b-01-r4" instanceId="{9504ED37-53EF-5518-B6C1-B53269F9D70C}" lat="44.5351823066" lon="-72.6157025995" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{9504ED37-53EF-5518-B6C1-B53269F9D70C}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-s1c-01-r4" instanceId="{94B00334-10CB-52E7-9034-8D188B74531B}" lat="44.5349652201" lon="-72.6156501941" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{94B00334-10CB-52E7-9034-8D188B74531B}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="kmvl-posts-w1ne-00-r4" instanceId="{9E9187FE-16A5-561A-97E7-44FDDD3DFCC6}" lat="44.5328771249" lon="-72.6151983269" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000000" imageComplexity="NORMAL">
+    <LibraryObject name="{9E9187FE-16A5-561A-97E7-44FDDD3DFCC6}" scale="1" />
+  </SceneryObject>
+</FSData>

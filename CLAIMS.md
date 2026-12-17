@@ -7,14 +7,14 @@ Release a claim the same way. A part is the files named in "Files"; touch other 
 | Part | Files | Claimed by | State |
 |---|---|---|---|
 | Airport ground and taxi graph (runway, taxiways, aprons, paint, taxi paths, parking) | `KMVL.xml` (airport element) | maintainer | Hand-placed; changes come as issues with evidence |
-| Terminal building | `ModelLib/kmvl-term/` | | Base textures only; needs doors, trim, weathering |
-| Airport buildings, north side | `ModelLib/kmvl-n-ne/`, `kmvl-n-nw/`, `kmvl-n-wh/`, `kmvl-n-gar/` | | Plain; untextured walls and roofs |
-| Airport buildings, centre | `ModelLib/kmvl-c-gray/`, `kmvl-c-large/`, `kmvl-c-small/` | | Plain; untextured walls and roofs |
-| Airport buildings, south and west | `ModelLib/kmvl-s-upper/`, `kmvl-wr-low/`, `kmvl-wr-n/`, `kmvl-wr-s/`, `south-hangar/` | | Plain; untextured walls and roofs |
-| Apron building | `ModelLib/kmvl-apron/` | | Has an interior; exterior plain |
-| Segmented circle and wind cone | `ModelLib/segmented-circle/` | | Done for now |
-| Farm yard buildings and vehicles | `ModelLib/kmvl-farm-*`, `tools/farm_buildings.py` | | Textured and weathered |
-| Construction site | `tools/make_site*.py`, `tools/site_layout.py` | | First pass: ground picture, heaps, terrain; no pipes, plant or barriers |
-| Route 100 road surface | `ModelLib/kmvl-vt100-ribbon-*`, `KMVL-VT100-ribbon.xml` | | Done for now |
-| Ground materials and grass patches | `tools/make_surfaces.py`, `tools/airfield-patches.json` | | Done for now |
-| Replacement aerial patches | `tools/make_aerial_patches.py`, `tools/data/` | | Not yet checked after a cold start |
+| Terminal building and vehicle lot | `ModelLib/kmvl-term/` | | Done for now; some doors approximate |
+| Airport buildings | `ModelLib/kmvl-n-*`, `kmvl-c-*`, `kmvl-s-upper-r2/`, `kmvl-wr-*`, `south-hangar-r2/` | | Metal siding and roofs; some doors approximate |
+| Open hangar | `ModelLib/kmvl-apron-r5/` | | Walls have no collision |
+| Fence, gate and shrubs | `ModelLib/kmvl-link-*`, `kmvl-posts-*`, `kmvl-shrub-*` | | Height and type estimated |
+| Beacon, fuel island, wind circle | `ModelLib/kmvl-beacon-mast-r2/`, `kmvl-fuel-island-r1/`, `kmvl-circle-panel-r1/` | | Positions approximate |
+| Farm yard buildings and vehicles | `ModelLib/kmvl-farm-*` | | Textured and weathered |
+| Roadside buildings | `ModelLib/kmvl-road-*` | | Plain rear walls where no reference was available |
+| Solar farm | `ModelLib/kmvl-f08-pair-*`, `kmvl-f08-fence-*` | | Panel tilt estimated |
+| VT-100 road surface | `ModelLib/kmvl-vt100-ribbon-*`, `KMVL-VT100-ribbon.xml` | | Done for now |
+| Ground materials and grass patches | `MaterialLib/` | | Done for now |
+| Aerial repairs | `CGL/aerial_images/` | | Done for now |

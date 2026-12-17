@@ -1,66 +1,66 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <FSData version="9.0">
   <SceneryObject displayName="kmvl-farm-barn-main 01" instanceId="{DB9D283E-66BB-5DE0-8B84-96C6CCFFE20A}" lat="44.541295600" lon="-72.615976500" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="270.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{4E64B482-5BBC-51F9-8196-87A9C92E42AA}" scale="1" />
+    <LibraryObject name="{C907AAE8-20A0-5537-9666-662871514398}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-barn-wing 03" instanceId="{9ADF4B53-EC27-51C6-875F-80AD2427855B}" lat="44.541054500" lon="-72.616179800" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="338.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{15B9122D-51B6-5146-95CB-1F96CBC59187}" scale="1" />
+    <LibraryObject name="{EF6A39AB-2B08-5EBC-9B92-EB2B51578056}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-shed-narrow 04" instanceId="{3B2B224F-3BB8-5637-B628-5B9D949289FF}" lat="44.541020400" lon="-72.615978900" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="177.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{BBE2DD26-286B-5F04-BD62-9A993847F409}" scale="1" />
+    <LibraryObject name="{7B7D2158-7D19-590E-B2B2-E9985E49098C}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-freestall 05" instanceId="{89DEB074-B7AF-5A2D-A18B-75EDC799158F}" lat="44.541032700" lon="-72.615773900" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="178.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{6C8D7ACC-A99E-5AAA-848B-0626B91520B4}" scale="1" />
+    <LibraryObject name="{C31E4862-C204-5A24-AAB3-5B2A0405AD82}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-shed-nw 06" instanceId="{CE0C4EA1-BB27-5818-9C20-4EA47F895C21}" lat="44.541215500" lon="-72.616510200" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="190.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{E627A0F7-D738-532A-BB11-A79FDE4C8603}" scale="1" />
+    <LibraryObject name="{D0903AE7-79F2-5511-9B11-1FA60E878A7F}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-shop 07" instanceId="{1C5180F2-AE3C-5F32-B178-8785F22448D6}" lat="44.540786400" lon="-72.616474300" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="177.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{983C3EC8-C532-5EBC-AA86-DD867E167992}" scale="1" />
+    <LibraryObject name="{83C481F4-45B1-5771-9AA4-8C3D329860C1}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-shed-yard 08" instanceId="{973F39E6-5A86-59EE-B4EC-06860E39EC5D}" lat="44.540760000" lon="-72.616120000" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="181.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{A7593C78-35B5-5A11-BBFB-55ADE1B16820}" scale="1" />
+    <LibraryObject name="{B6CF8016-79B7-590E-9E35-B23F74E77161}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-dark-n 09" instanceId="{BACAB6C5-296E-5640-B13C-B795A2B75992}" lat="44.540382599" lon="-72.616104100" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="172.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{D66350E9-DE17-5053-A8F2-8E514DE84F7D}" scale="1" />
+    <LibraryObject name="{27DB7435-6332-58F9-B0AD-C312C3294A28}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-dark-s 10" instanceId="{065BF214-E87D-5A83-8E0A-01FFD090846B}" lat="44.540275500" lon="-72.616200200" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{6A806C4C-9224-53C7-9FBF-44422559DEE6}" scale="1" />
+    <LibraryObject name="{4D3CCDEA-6B59-5386-BECC-1A27EE5DBA91}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-house-red 11" instanceId="{4C955BBA-73FA-50A0-B9CF-B2B3B9DB6B7F}" lat="44.540945900" lon="-72.616929000" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="260.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{71141E01-EE88-592E-B453-6636276D08F3}" scale="1" />
+    <LibraryObject name="{25B421C8-9114-5854-9556-601E989D49C7}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-house-white 12" instanceId="{C1EC63F4-FF3F-5223-876E-2EDCDED48703}" lat="44.540840000" lon="-72.617210000" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="255.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{194410FE-1B8C-5C3C-937A-AA1DA40B4B7F}" scale="1" />
+    <LibraryObject name="{40387571-B96D-5252-B89F-42970E5C1205}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="kmvl-farm-longhouse 13" instanceId="{C973E943-E1C7-5901-837E-0542E186E18F}" lat="44.540451400" lon="-72.617099200" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="246.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{9320A38F-E881-5EFA-A1F2-8F56D4A2824B}" scale="1" />
-  </SceneryObject>
+  <!-- D019 prior <SceneryObject displayName="kmvl-farm-longhouse 13" instanceId="{C973E943-E1C7-5901-837E-0542E186E18F}" lat="44.540451400" lon="-72.617099200" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="246.0000" imageComplexity="NORMAL">
+    <LibraryObject name="{9FE1EA64-A955-5F56-B3C8-204D25A8645E}" scale="1" />
+  </SceneryObject> -->
   <SceneryObject displayName="kmvl-farm-silo 15" instanceId="{11B01AC5-FA8E-528A-BB9E-A5FA8D9BF792}" lat="44.541394399" lon="-72.616041500" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="180.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{67C1C9D9-9E72-5B96-88F0-E8DB17AFC509}" scale="1" />
+    <LibraryObject name="{6B64461E-3CAB-5D0D-8BF4-B6D7021441C5}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-wagon 30" instanceId="{46480E0D-3D21-571E-BB99-6972C3AC269E}" lat="44.540457589" lon="-72.615690724" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="5.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{CB27C879-3043-5BF2-BC07-CA4374487165}" scale="1" />
+    <LibraryObject name="{1A0295BA-CAD7-5B04-9845-D7D02E83C82F}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-bale-row 31" instanceId="{FD40188F-CD08-552F-9CBF-2789B0EE633C}" lat="44.540328014" lon="-72.615613844" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="70.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{532A0C31-6EEA-5FC8-8E6B-0FAFF13F9680}" scale="1" />
+    <LibraryObject name="{B4DD4B27-1BD4-56C5-BE9A-9451882C1FEA}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-bale-row 32" instanceId="{9A79E9C2-A53A-538A-81A1-F24AD0BC1B13}" lat="44.540344079" lon="-72.615622034" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="70.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{532A0C31-6EEA-5FC8-8E6B-0FAFF13F9680}" scale="1" />
+    <LibraryObject name="{B4DD4B27-1BD4-56C5-BE9A-9451882C1FEA}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-bale-row 33" instanceId="{FDF836B0-7CEB-52CE-92F4-852E22CE7B89}" lat="44.540360145" lon="-72.615630224" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="70.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{532A0C31-6EEA-5FC8-8E6B-0FAFF13F9680}" scale="1" />
+    <LibraryObject name="{B4DD4B27-1BD4-56C5-BE9A-9451882C1FEA}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-bale-row 34" instanceId="{58EF10F1-2501-5A6F-A3BE-08B6575CB5A6}" lat="44.540251528" lon="-72.615544525" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="108.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{532A0C31-6EEA-5FC8-8E6B-0FAFF13F9680}" scale="1" />
+    <LibraryObject name="{B4DD4B27-1BD4-56C5-BE9A-9451882C1FEA}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-bale-row 35" instanceId="{080C1261-B67E-5DA5-89D5-09B36751FFF0}" lat="44.540230832" lon="-72.615405888" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="95.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{532A0C31-6EEA-5FC8-8E6B-0FAFF13F9680}" scale="1" />
+    <LibraryObject name="{B4DD4B27-1BD4-56C5-BE9A-9451882C1FEA}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-stock-trailer 36" instanceId="{577C4A9B-002C-566B-A3A5-DA199BC38859}" lat="44.540197538" lon="-72.615525620" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="95.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{56436E0A-977D-55CC-A19C-CB65B4B5E486}" scale="1" />
+    <LibraryObject name="{92C828B7-8B37-547F-91CB-DCE15087DBD2}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="kmvl-farm-stock-trailer 37" instanceId="{1DFFF1E8-A889-573F-991A-72365FB01AB7}" lat="44.540160645" lon="-72.615501674" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" pitch="0" bank="0" heading="98.0000" imageComplexity="NORMAL">
-    <LibraryObject name="{56436E0A-977D-55CC-A19C-CB65B4B5E486}" scale="1" />
+    <LibraryObject name="{92C828B7-8B37-547F-91CB-DCE15087DBD2}" scale="1" />
   </SceneryObject>
 </FSData>

@@ -1,0 +1,161 @@
+{
+  "asset": {
+    "version": "2.0"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "kmvl-fuel-island-r1_LOD00"
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "COLOR_0": 2,
+            "TEXCOORD_0": 4
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "kmvl-fuel-island-r1",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.88,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kmvl-fuel-island-r1_LOD00.bin",
+      "byteLength": 351600
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 84384
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 84384,
+      "byteLength": 84384
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 168768,
+      "byteLength": 112512
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 281280,
+      "byteLength": 14064
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 295344,
+      "byteLength": 56256
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 7032,
+      "type": "VEC3",
+      "min": [
+        -5.5,
+        -0.5400000214576721,
+        -7.900000095367432
+      ],
+      "max": [
+        5.5,
+        4.190000057220459,
+        7.900000095367432
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 7032,
+      "type": "VEC3",
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 7032,
+      "type": "VEC4",
+      "min": [
+        0.007155037004573032,
+        0.020951131914781092,
+        0.007155037004573032,
+        1.0
+      ],
+      "max": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 7032,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        7031
+      ]
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 7032,
+      "type": "VEC2"
+    }
+  ],
+  "images": [
+    {
+      "uri": "kmvl-fuel-grades-r1.png"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0
+    }
+  ]
+}
